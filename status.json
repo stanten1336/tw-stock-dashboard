@@ -1,40 +1,40 @@
 {
- "built": "2026-12-08T06:05:41.905801+08:00",
+ "built": "2026-12-08T17:16:21.775797+08:00",
  "prediction": {
-  "date": "2026-12-07",
-  "made": "2026-12-08 06:05",
-  "close": 38886.28,
-  "score": -6,
-  "verdict": "偏空",
-  "conf": "高",
+  "date": "2026-12-08",
+  "made": "2026-12-08 17:16",
+  "close": 38976.81,
+  "score": -1,
+  "verdict": "中性",
+  "conf": "低",
   "signals": [
    {
     "name": "台指期夜盤",
-    "val": "-0.97%（12/08 04:59）",
-    "s": -1,
+    "val": "+0.25%（12/08 17:17）",
+    "s": 0,
     "w": 2
    },
    {
     "name": "那斯達克期貨",
-    "val": "-1.67%（12/08 05:55）",
-    "s": -1,
+    "val": "+0.89%（12/08 17:05）",
+    "s": 1,
     "w": 1
    },
    {
     "name": "加權 vs 20 日線",
-    "val": "-3.9%",
+    "val": "-3.2%",
     "s": -1,
     "w": 1
    },
    {
     "name": "市場寬度",
-    "val": "23%",
-    "s": -1,
+    "val": "32%",
+    "s": 0,
     "w": 1
    },
    {
     "name": "外資當日",
-    "val": "-107 億",
+    "val": "-249 億",
     "s": -1,
     "w": 1
    }
@@ -42,34 +42,16 @@
  },
  "news": [
   {
-   "title": "紐約Fed調查：一年通膨預期降至3.5% 美國民眾卻更怕自己丟工作",
-   "url": "https://news.cnyes.com/news/id/6683680",
-   "src": "鉅亨網",
-   "ts": "2026-12-08T01:00:08+08:00",
-   "cat": "央行",
-   "dir": 0,
-   "key": "3.5%",
-   "exp": {
-    "lab": "預期不明",
-    "actual": "3.5%",
-    "exp": "3.9%",
-    "prior": null,
-    "held": true,
-    "dissent": null,
-    "impact": "利率不變 → 重點看聲明用語與異議票，觀察美債殖利率反應"
-   }
-  },
-  {
-   "title": "輝達與中國「秘密協議」條款曝光 股價再跌近6%",
-   "url": "https://news.cnyes.com/news/id/6683760",
-   "src": "鉅亨網",
-   "ts": "2026-12-08T05:33:17+08:00",
+   "title": "AI疑慮升溫 小摩大砍韓股2027年目標價42%",
+   "url": "https://money.udn.com/money/story/5599/9927703",
+   "src": "經濟日報",
+   "ts": "2026-12-08T17:11:08+08:00",
    "cat": "產業",
    "dir": 0,
-   "key": "6%",
+   "key": "42%",
    "exp": {
     "lab": "預期不明",
-    "actual": "6%",
+    "actual": "42%",
     "exp": null,
     "prior": null,
     "held": false,
@@ -78,57 +60,57 @@
    }
   },
   {
-   "title": "台股20倍本益比上看6萬點 張錫：AI進入檢驗期 緊抱龍頭賺耐心財",
-   "url": "https://news.cnyes.com/news/id/6683535",
-   "src": "鉅亨網",
-   "ts": "2026-12-07T22:32:18+08:00",
-   "cat": "產業",
-   "dir": 0,
-   "key": "20倍",
-   "exp": {
-    "lab": "預期不明",
-    "actual": "20倍",
-    "exp": null,
-    "prior": null,
-    "held": false,
-    "dissent": null,
-    "impact": "對台股影響有限"
-   }
-  },
-  {
-   "title": "歐元區第三季GDP季增0.4%庫存撐住成長，出口與投資轉弱",
-   "url": "https://news.cnyes.com/news/id/6683465",
-   "src": "鉅亨網",
-   "ts": "2026-12-07T20:30:38+08:00",
-   "cat": "經濟數據",
-   "dir": 1,
-   "key": "0.4%",
-   "exp": {
-    "lab": "預期不明",
-    "actual": "0.4%",
-    "exp": null,
-    "prior": null,
-    "held": false,
-    "dissent": null,
-    "impact": "預期不明 → 看市場反應（費半、夜盤）判斷"
-   }
-  },
-  {
-   "title": "營收速報 - 昇陽半導體(8028)11月營收5.44億元年增率高達32.44％",
-   "url": "https://news.cnyes.com/news/id/6683405",
-   "src": "鉅亨網",
-   "ts": "2026-12-07T19:50:36+08:00",
+   "title": "健鼎營收／11月139億元創新高 前十一月破千億元",
+   "url": "https://money.udn.com/money/story/5710/9927661",
+   "src": "經濟日報",
+   "ts": "2026-12-08T16:55:51+08:00",
    "cat": "財報",
    "dir": 1,
-   "key": "32.44％",
+   "key": "139億元",
    "exp": {
     "lab": "預期不明",
-    "actual": "32.44％",
+    "actual": "139億元",
     "exp": null,
     "prior": null,
     "held": false,
     "dissent": null,
     "impact": "未提到市場預期 → 只看年增／季增方向與隔日股價反應"
+   }
+  },
+  {
+   "title": "台塑四寶11月營收1,585億元 南亞創新高 台塑、台化、台塑化月減",
+   "url": "https://money.udn.com/money/story/5710/9927614",
+   "src": "經濟日報",
+   "ts": "2026-12-08T16:40:06+08:00",
+   "cat": "財報",
+   "dir": 1,
+   "key": "1,585億元",
+   "exp": {
+    "lab": "預期不明",
+    "actual": "1,585億元",
+    "exp": null,
+    "prior": null,
+    "held": false,
+    "dissent": null,
+    "impact": "未提到市場預期 → 只看年增／季增方向與隔日股價反應"
+   }
+  },
+  {
+   "title": "美要求76億美元建AI電廠 韓國擬12月下旬作決定",
+   "url": "https://money.udn.com/money/story/5599/9927588",
+   "src": "經濟日報",
+   "ts": "2026-12-08T16:31:47+08:00",
+   "cat": "產業",
+   "dir": 0,
+   "key": "76億美元",
+   "exp": {
+    "lab": "預期不明",
+    "actual": "76億美元",
+    "exp": null,
+    "prior": null,
+    "held": false,
+    "dissent": null,
+    "impact": "對台股影響有限"
    }
   }
  ],
@@ -145,18 +127,18 @@
   {
    "key": "NDX",
    "name": "Nasdaq",
-   "val": 23826.03515625,
-   "chg": -1.4914930847018892,
-   "chg_abs": -360.744140625,
+   "val": 23826.0390625,
+   "chg": -1.4914769343498668,
+   "chg_abs": -360.740234375,
    "date": "2026-12-07",
    "src": "Yahoo ^IXIC"
   },
   {
    "key": "SOX",
    "name": "費半",
-   "val": 8991.845703125,
-   "chg": -3.9587240460698503,
-   "chg_abs": -370.634765625,
+   "val": 8991.849609375,
+   "chg": -3.9586823236864244,
+   "chg_abs": -370.630859375,
    "date": "2026-12-07",
    "src": "Yahoo ^SOX"
   },
@@ -172,19 +154,19 @@
   {
    "key": "TXN",
    "name": "台指期夜盤",
-   "val": 38534.0,
-   "chg": -0.97,
-   "chg_abs": -377.0,
-   "date": "12/08 04:59",
+   "val": 39139.0,
+   "chg": 0.25,
+   "chg_abs": 96.0,
+   "date": "12/08 17:17",
    "src": "期交所 MIS（盤後時段）"
   },
   {
    "key": "TWD",
    "name": "美元/台幣",
-   "val": 32.96900177001953,
-   "chg": 0.15493803869071066,
-   "chg_abs": 0.05100250244140625,
-   "date": "2026-12-07",
+   "val": 32.948001861572266,
+   "chg": -0.27783727053515284,
+   "chg_abs": -0.091796875,
+   "date": "2026-12-08",
    "src": "Yahoo TWD=X"
   },
   {
@@ -208,39 +190,46 @@
  ],
  "regime": "空頭・高波動",
  "five": "空頭",
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "sentiment": {
-  "value": 32.2,
-  "zone": "偏空",
-  "date": "2026-12-07",
+  "value": 43.0,
+  "zone": "中性",
+  "date": "2026-12-08",
   "last5": [
    [
-    "2026-11-30",
-    46.9
-   ],
-   [
     "2026-12-01",
-    40.8
+    40.6
    ],
    [
     "2026-12-02",
-    36.2
+    36.1
    ],
    [
     "2026-12-03",
-    55.4
+    55.2
    ],
    [
     "2026-12-04",
-    61.3
+    61.0
    ],
    [
     "2026-12-07",
-    32.2
+    31.1
+   ],
+   [
+    "2026-12-08",
+    43.0
    ]
   ]
  },
- "fails": [],
+ "fails": [
+  "鉅亨網 headline：HTTPError",
+  "鉅亨網 tw_stock：HTTPError",
+  "鉅亨網 us_stock：HTTPError",
+  "鉅亨網 wd_macro：HTTPError",
+  "鉅亨網 tw_macro：HTTPError",
+  "鉅亨網 forex：HTTPError"
+ ],
  "lights": [
   {
    "name": "美國殖利率曲線 10年−2年",
@@ -300,28 +289,28 @@
   },
   {
    "name": "市場寬度（站上 20MA 比例）",
-   "val": "23%",
-   "lv": "red",
+   "val": "32%",
+   "lv": "yellow",
    "thr": "≥50% 綠；30～50% 黃；<30% 紅",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "note": "上市、20 日均成交 ≥ 5,000 萬、未還原收盤近似",
-   "short": "23%",
+   "short": "32%",
    "expl": "市場寬度：成交量夠大的股票中，站上自己 20 日均線的比例。寬度高於五成代表多數股票健康，適合做波段；低於四成就要小心，選股難度會變高，買錯的機率也比較大。",
-   "bar": "<div class=\"sbar\"><i style=\"left:0.0%;width:37.5%;background:#D33439\"></i><i style=\"left:37.5%;width:12.5%;background:#F7DB88\"></i><i style=\"left:50.0%;width:12.5%;background:#F7DB88\"></i><i style=\"left:62.5%;width:37.5%;background:#4BB462\"></i><b style=\"left:28.3%\"></b><em style=\"left:37.5%\">30</em><em style=\"left:50.0%\">40</em><em style=\"left:62.5%\">50</em></div>"
+   "bar": "<div class=\"sbar\"><i style=\"left:0.0%;width:37.5%;background:#D33439\"></i><i style=\"left:37.5%;width:12.5%;background:#F7DB88\"></i><i style=\"left:50.0%;width:12.5%;background:#F7DB88\"></i><i style=\"left:62.5%;width:37.5%;background:#4BB462\"></i><b style=\"left:40.1%\"></b><em style=\"left:37.5%\">30</em><em style=\"left:50.0%\">40</em><em style=\"left:62.5%\">50</em></div>"
   },
   {
    "name": "0050 對季線／半年線",
-   "val": "收盤 91.65｜60MA 104.09｜120MA 104.32",
+   "val": "收盤 91.30｜60MA 103.78｜120MA 104.23",
    "lv": "red",
    "thr": "兩條都在上 綠；只站上一條 黃；都跌破 紅",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "note": "",
    "short": "季↓ 半年↓"
   }
  ],
  "avoid": {
   "regime": "空頭震盪",
-  "regime_date": "2026-12-07",
+  "regime_date": "2026-12-08",
   "index_rebalance": true,
   "january": false,
   "bear_no_exdiv": false,
