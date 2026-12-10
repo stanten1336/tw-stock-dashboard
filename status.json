@@ -1,40 +1,40 @@
 {
- "built": "2026-12-10T06:09:52.811384+08:00",
+ "built": "2026-12-10T17:19:25.138818+08:00",
  "prediction": {
-  "date": "2026-12-09",
-  "made": "2026-12-10 06:09",
-  "close": 38633.29,
-  "score": 1,
-  "verdict": "中性",
-  "conf": "低",
+  "date": "2026-12-10",
+  "made": "2026-12-10 17:19",
+  "close": 38880.12,
+  "score": -5,
+  "verdict": "偏空",
+  "conf": "高",
   "signals": [
    {
     "name": "台指期夜盤",
-    "val": "+2.77%（12/10 04:59）",
-    "s": 1,
+    "val": "-0.55%（12/10 17:20）",
+    "s": -1,
     "w": 2
    },
    {
     "name": "那斯達克期貨",
-    "val": "+0.80%（12/10 05:55）",
-    "s": 1,
+    "val": "-1.29%（12/10 17:10）",
+    "s": -1,
     "w": 1
    },
    {
     "name": "加權 vs 20 日線",
-    "val": "-3.4%",
+    "val": "-2.2%",
     "s": -1,
     "w": 1
    },
    {
     "name": "市場寬度",
-    "val": "31%",
+    "val": "48%",
     "s": 0,
     "w": 1
    },
    {
     "name": "外資當日",
-    "val": "-357 億",
+    "val": "-83 億",
     "s": -1,
     "w": 1
    }
@@ -42,34 +42,52 @@
  },
  "news": [
   {
-   "title": "聯準會發布 FOMC 利率決策聲明",
+   "title": "聯準會發布 FOMC 利率決策聲明：利率區間 4.00%~4.25%",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
    "src": "Federal Reserve（官方）",
    "ts": "2026-12-10T03:00:00+08:00",
    "cat": "央行",
-   "dir": 0,
-   "key": "官方",
+   "dir": 1,
+   "key": "4.00%~4.25%",
    "exp": {
     "lab": "預期不明",
-    "actual": "官方",
+    "actual": "4.00%~4.25%",
     "exp": null,
     "prior": null,
-    "held": false,
+    "held": true,
     "dissent": null,
     "impact": "利率不變 → 重點看聲明用語與異議票，觀察美債殖利率反應"
    }
   },
   {
-   "title": "安碁資訊11月 EPS 1.29元",
-   "url": "https://money.udn.com/money/story/11074/9930431",
-   "src": "經濟日報",
-   "ts": "2026-12-10T00:00:54+08:00",
-   "cat": "財報",
-   "dir": -1,
-   "key": "EPS 1.29元",
+   "title": "〈台股盤後〉開高一度漲近千點震盪收漲247點失守3萬9 台積電填息後翻黑",
+   "url": "https://news.cnyes.com/news/id/6688014",
+   "src": "鉅亨網",
+   "ts": "2026-12-10T13:51:20+08:00",
+   "cat": "產業",
+   "dir": 1,
+   "key": "247點",
    "exp": {
     "lab": "預期不明",
-    "actual": "EPS 1.29元",
+    "actual": "247點",
+    "exp": null,
+    "prior": null,
+    "held": false,
+    "dissent": null,
+    "impact": "對相關供應鏈偏多"
+   }
+  },
+  {
+   "title": "台積電11月營收月減4.3%仍寫歷史次高 Q4財測達陣近七成",
+   "url": "https://news.cnyes.com/news/id/6686245",
+   "src": "鉅亨網",
+   "ts": "2026-12-10T14:13:08+08:00",
+   "cat": "財報",
+   "dir": 0,
+   "key": "4.3%",
+   "exp": {
+    "lab": "預期不明",
+    "actual": "4.3%",
     "exp": null,
     "prior": null,
     "held": false,
@@ -78,21 +96,39 @@
    }
   },
   {
-   "title": "世界先進11月合併營收月增12% 弘塑月增11%",
-   "url": "https://money.udn.com/money/story/11074/9930429",
-   "src": "經濟日報",
-   "ts": "2026-12-10T00:02:01+08:00",
+   "title": "台積電11月營收年增63.5%前11月突破5兆元",
+   "url": "https://news.cnyes.com/news/id/6688091",
+   "src": "鉅亨網",
+   "ts": "2026-12-10T14:01:38+08:00",
    "cat": "財報",
    "dir": 1,
-   "key": "12%",
+   "key": "63.5%",
    "exp": {
     "lab": "預期不明",
-    "actual": "12%",
+    "actual": "63.5%",
     "exp": null,
     "prior": null,
     "held": false,
     "dissent": null,
     "impact": "未提到市場預期 → 只看年增／季增方向與隔日股價反應"
+   }
+  },
+  {
+   "title": "黃仁勳年薪降至1美元輝達發6,000萬美元獎勵留才",
+   "url": "https://news.cnyes.com/news/id/6687774",
+   "src": "鉅亨網",
+   "ts": "2026-12-10T09:30:08+08:00",
+   "cat": "產業",
+   "dir": 0,
+   "key": "1美元",
+   "exp": {
+    "lab": "預期不明",
+    "actual": "1美元",
+    "exp": null,
+    "prior": null,
+    "held": false,
+    "dissent": null,
+    "impact": "對台股影響有限"
    }
   }
  ],
@@ -109,18 +145,18 @@
   {
    "key": "NDX",
    "name": "Nasdaq",
-   "val": 24063.3828125,
-   "chg": 0.15513721725908258,
-   "chg_abs": 37.2734375,
+   "val": 24063.380859375,
+   "chg": 0.15512908808190673,
+   "chg_abs": 37.271484375,
    "date": "2026-12-09",
    "src": "Yahoo ^IXIC"
   },
   {
    "key": "SOX",
    "name": "費半",
-   "val": 9228.14453125,
-   "chg": 3.2944944990463743,
-   "chg_abs": 294.32421875,
+   "val": 9228.1396484375,
+   "chg": 3.2944398436768996,
+   "chg_abs": 294.3193359375,
    "date": "2026-12-09",
    "src": "Yahoo ^SOX"
   },
@@ -136,19 +172,19 @@
   {
    "key": "TXN",
    "name": "台指期夜盤",
-   "val": 39695.0,
-   "chg": 2.77,
-   "chg_abs": 1071.0,
-   "date": "12/10 04:59",
+   "val": 38755.0,
+   "chg": -0.55,
+   "chg_abs": -213.0,
+   "date": "12/10 17:20",
    "src": "期交所 MIS（盤後時段）"
   },
   {
    "key": "TWD",
    "name": "美元/台幣",
-   "val": 32.99800109863281,
-   "chg": 0.1007113906399626,
-   "chg_abs": 0.033199310302734375,
-   "date": "2026-12-09",
+   "val": 33.04899978637695,
+   "chg": 0.267891139929044,
+   "chg_abs": 0.08829879760742188,
+   "date": "2026-12-10",
    "src": "Yahoo TWD=X"
   },
   {
@@ -172,23 +208,19 @@
  ],
  "regime": "空頭・高波動",
  "five": "大空頭",
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "sentiment": {
-  "value": 45.2,
-  "zone": "中性",
-  "date": "2026-12-09",
+  "value": 28.4,
+  "zone": "偏空",
+  "date": "2026-12-10",
   "last5": [
-   [
-    "2026-12-02",
-    35.9
-   ],
    [
     "2026-12-03",
     54.8
    ],
    [
     "2026-12-04",
-    60.6
+    60.8
    ],
    [
     "2026-12-07",
@@ -200,17 +232,17 @@
    ],
    [
     "2026-12-09",
-    45.2
+    38.4
+   ],
+   [
+    "2026-12-10",
+    28.4
    ]
   ]
  },
  "fails": [
-  "鉅亨網 headline：ReadTimeout",
-  "鉅亨網 tw_stock：ReadTimeout",
-  "鉅亨網 us_stock：ReadTimeout",
-  "鉅亨網 wd_macro：ReadTimeout",
-  "鉅亨網 forex：ReadTimeout",
-  "經濟日報 RSS：ParseError"
+  "處置股名單取得失敗：JSONDecodeError",
+  "事件交易提醒（法說會）：RuntimeError"
  ],
  "lights": [
   {
@@ -271,28 +303,28 @@
   },
   {
    "name": "市場寬度（站上 20MA 比例）",
-   "val": "31%",
+   "val": "48%",
    "lv": "yellow",
    "thr": "≥50% 綠；30～50% 黃；<30% 紅",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "note": "上市、20 日均成交 ≥ 5,000 萬、未還原收盤近似",
-   "short": "31%",
+   "short": "48%",
    "expl": "市場寬度：成交量夠大的股票中，站上自己 20 日均線的比例。寬度高於五成代表多數股票健康，適合做波段；低於四成就要小心，選股難度會變高，買錯的機率也比較大。",
-   "bar": "<div class=\"sbar\"><i style=\"left:0.0%;width:37.5%;background:#D33439\"></i><i style=\"left:37.5%;width:12.5%;background:#F7DB88\"></i><i style=\"left:50.0%;width:12.5%;background:#F7DB88\"></i><i style=\"left:62.5%;width:37.5%;background:#4BB462\"></i><b style=\"left:38.6%\"></b><em style=\"left:37.5%\">30</em><em style=\"left:50.0%\">40</em><em style=\"left:62.5%\">50</em></div>"
+   "bar": "<div class=\"sbar\"><i style=\"left:0.0%;width:37.5%;background:#D33439\"></i><i style=\"left:37.5%;width:12.5%;background:#F7DB88\"></i><i style=\"left:50.0%;width:12.5%;background:#F7DB88\"></i><i style=\"left:62.5%;width:37.5%;background:#4BB462\"></i><b style=\"left:60.6%\"></b><em style=\"left:37.5%\">30</em><em style=\"left:50.0%\">40</em><em style=\"left:62.5%\">50</em></div>"
   },
   {
    "name": "0050 對季線／半年線",
-   "val": "收盤 90.45｜60MA 103.46｜120MA 104.11",
+   "val": "收盤 91.10｜60MA 103.48｜120MA 104.12",
    "lv": "red",
    "thr": "兩條都在上 綠；只站上一條 黃；都跌破 紅",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "note": "",
    "short": "季↓ 半年↓"
   }
  ],
  "avoid": {
   "regime": "空頭震盪",
-  "regime_date": "2026-12-09",
+  "regime_date": "2026-12-10",
   "index_rebalance": true,
   "january": false,
   "bear_no_exdiv": false,
