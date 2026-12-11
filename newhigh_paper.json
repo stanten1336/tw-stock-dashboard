@@ -2,22 +2,124 @@
  "name": "創新高＋營收（提早進場・平均分配）紙上帳戶",
  "acct_id": "C",
  "start": "2026-11-04",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "state": "ok",
- "total_pct": -1.43,
- "b0050_pct": -10.635,
- "vs_0050_pp": 9.205,
- "cash_pct": 29.77,
+ "total_pct": -5.908,
+ "b0050_pct": -15.491,
+ "vs_0050_pp": 9.583,
+ "cash_pct": 0.17,
  "open": [
+  {
+   "code": "6782",
+   "name": "視陽",
+   "batch": "2026-11營收",
+   "entry_date": "2026-11-11",
+   "entry_price": 296.0,
+   "weight_pct": 9.69,
+   "last_price": 337.5,
+   "net_pct_if_sold": 13.35
+  },
+  {
+   "code": "2530",
+   "name": "華建",
+   "batch": "2026-11營收",
+   "entry_date": "2026-12-11",
+   "entry_price": 18.55,
+   "weight_pct": 9.27,
+   "last_price": 17.9,
+   "net_pct_if_sold": -4.07
+  },
+  {
+   "code": "2464",
+   "name": "盟立",
+   "batch": "2026-11營收",
+   "entry_date": "2026-12-11",
+   "entry_price": 170.0,
+   "weight_pct": 9.41,
+   "last_price": 166.5,
+   "net_pct_if_sold": -2.63
+  },
+  {
+   "code": "1723",
+   "name": "中碳",
+   "batch": "2026-11營收",
+   "entry_date": "2026-12-11",
+   "entry_price": 69.7,
+   "weight_pct": 9.47,
+   "last_price": 68.7,
+   "net_pct_if_sold": -2.01
+  },
+  {
+   "code": "2395",
+   "name": "研華",
+   "batch": "2026-11營收",
+   "entry_date": "2026-12-11",
+   "entry_price": 656.0,
+   "weight_pct": 9.48,
+   "last_price": 649.0,
+   "net_pct_if_sold": -1.65
+  },
+  {
+   "code": "2030",
+   "name": "彰源",
+   "batch": "2026-11營收",
+   "entry_date": "2026-12-11",
+   "entry_price": 25.1,
+   "weight_pct": 9.42,
+   "last_price": 24.6,
+   "net_pct_if_sold": -2.56
+  },
+  {
+   "code": "4576",
+   "name": "大銀微系統",
+   "batch": "2026-11營收",
+   "entry_date": "2026-12-11",
+   "entry_price": 252.0,
+   "weight_pct": 8.78,
+   "last_price": 230.5,
+   "net_pct_if_sold": -9.07
+  },
+  {
+   "code": "2316",
+   "name": "楠梓電",
+   "batch": "2026-11營收",
+   "entry_date": "2026-12-11",
+   "entry_price": 127.5,
+   "weight_pct": 9.68,
+   "last_price": 128.5,
+   "net_pct_if_sold": 0.2
+  },
+  {
+   "code": "3023",
+   "name": "信邦",
+   "batch": "2026-11營收",
+   "entry_date": "2026-12-11",
+   "entry_price": 294.0,
+   "weight_pct": 9.67,
+   "last_price": 296.5,
+   "net_pct_if_sold": 0.26
+  },
+  {
+   "code": "2006",
+   "name": "東和鋼鐵",
+   "batch": "2026-11營收",
+   "entry_date": "2026-12-11",
+   "entry_price": 89.0,
+   "weight_pct": 9.48,
+   "last_price": 87.9,
+   "net_pct_if_sold": -1.81
+  }
+ ],
+ "closed": [
   {
    "code": "1416",
    "name": "廣豐",
    "batch": "2026-10營收",
    "entry_date": "2026-11-04",
    "entry_price": 13.65,
-   "weight_pct": 10.12,
-   "last_price": 15.95,
-   "net_pct_if_sold": 16.17
+   "exit_date": "2026-12-11",
+   "exit_price": 15.05,
+   "net_pct": 9.61
   },
   {
    "code": "1802",
@@ -25,9 +127,9 @@
    "batch": "2026-10營收",
    "entry_date": "2026-11-04",
    "entry_price": 69.2,
-   "weight_pct": 11.53,
-   "last_price": 64.6,
-   "net_pct_if_sold": -7.19
+   "exit_date": "2026-12-11",
+   "exit_price": 61.3,
+   "net_pct": -11.93
   },
   {
    "code": "2465",
@@ -35,19 +137,9 @@
    "batch": "2026-10營收",
    "entry_date": "2026-11-11",
    "entry_price": 149.5,
-   "weight_pct": 8.97,
-   "last_price": 106.0,
-   "net_pct_if_sold": -29.51
-  },
-  {
-   "code": "6782",
-   "name": "視陽",
-   "batch": "2026-10營收",
-   "entry_date": "2026-11-11",
-   "entry_price": 296.0,
-   "weight_pct": 14.54,
-   "last_price": 340.5,
-   "net_pct_if_sold": 14.36
+   "exit_date": "2026-12-11",
+   "exit_price": 100.5,
+   "net_pct": -33.17
   },
   {
    "code": "4426",
@@ -55,9 +147,9 @@
    "batch": "2026-10營收",
    "entry_date": "2026-11-11",
    "entry_price": 9.17,
-   "weight_pct": 9.84,
-   "last_price": 7.13,
-   "net_pct_if_sold": -22.7
+   "exit_date": "2026-12-11",
+   "exit_price": 7.07,
+   "net_pct": -23.35
   },
   {
    "code": "2468",
@@ -65,71 +157,30 @@
    "batch": "2026-10營收",
    "entry_date": "2026-11-11",
    "entry_price": 66.0,
-   "weight_pct": 14.1,
-   "last_price": 73.5,
-   "net_pct_if_sold": 10.71
+   "exit_date": "2026-12-11",
+   "exit_price": 71.6,
+   "net_pct": 7.85
   }
  ],
- "closed": [],
- "n_closed": 0,
- "win_rate_pct": null,
- "avg_net_pct": null,
- "next_decision": "2026-12-10",
- "next_rev_month": "2026-11",
+ "n_closed": 5,
+ "win_rate_pct": 40.0,
+ "avg_net_pct": -10.2,
+ "next_decision": "2027-01-11",
+ "next_rev_month": "2026-12",
  "preview": {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "rev_month": "2026-11",
-  "n_pool": 12,
+  "n_pool": 2,
   "picks": [
-   {
-    "code": "2530",
-    "name": "華建",
-    "yoy": 21143.9
-   },
-   {
-    "code": "2464",
-    "name": "盟立",
-    "yoy": 109.9
-   },
-   {
-    "code": "1723",
-    "name": "中碳",
-    "yoy": 106.3
-   },
-   {
-    "code": "2395",
-    "name": "研華",
-    "yoy": 97.5
-   },
-   {
-    "code": "2030",
-    "name": "彰源",
-    "yoy": 86.9
-   },
-   {
-    "code": "4576",
-    "name": "大銀微系統",
-    "yoy": 84.0
-   },
-   {
-    "code": "6782",
-    "name": "視陽",
-    "yoy": 55.6
-   },
-   {
-    "code": "2316",
-    "name": "楠梓電",
-    "yoy": 50.8
-   },
    {
     "code": "3023",
     "name": "信邦",
     "yoy": 35.3
    },
    {
-    "code": "2006",
-    "name": "東和鋼鐵",
-    "yoy": 34.3
+    "code": "1210",
+    "name": "大成",
+    "yoy": 12.1
    }
   ]
  },
@@ -275,6 +326,11 @@
    "date": "2026-12-10",
    "C": -1.43,
    "b0050": -10.635
+  },
+  {
+   "date": "2026-12-11",
+   "C": -5.908,
+   "b0050": -15.491
   }
  ],
  "batches": [
@@ -291,6 +347,13 @@
    "label": "2026-10營收",
    "rev_month": "2026-10",
    "n": 6
+  },
+  {
+   "entry": "2026-12-11",
+   "decision": "2026-12-10",
+   "label": "2026-11營收",
+   "rev_month": "2026-11",
+   "n": 10
   }
  ],
  "skipped": [],
