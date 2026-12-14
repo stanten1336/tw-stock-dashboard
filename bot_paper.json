@@ -1,8 +1,8 @@
 {
  "name": "伊藤小助手紙上帳戶",
  "start": "2026-11-02",
- "updated": "2026-12-11",
- "b0050_pct": -17.56,
+ "updated": "2026-12-14",
+ "b0050_pct": -16.699,
  "rules": {
   "entry": {
    "③⭐": "③⭐ 月營收＋毛利率（60 日漲幅前 5）：進場日收盤買，開盤跳空 ≥5% 改開盤買",
@@ -18,8 +18,8 @@
   "A": {
    "name": "A：0050 核心＋衛星",
    "desc": "0050 65%（11/02 收盤買進抱著）＋衛星每檔 5%（最多 5 檔、共 25%）＋現金 10%",
-   "total_pct": -14.743,
-   "vs_0050_pp": 2.817,
+   "total_pct": -15.019,
+   "vs_0050_pp": 1.68,
    "open": [
     {
      "acct": "A",
@@ -31,8 +31,8 @@
      "entry_rule": "收盤",
      "entry_price": 104.1,
      "weight_pct": 65.0,
-     "last_price": 86.15,
-     "net_pct_if_sold": -17.56
+     "last_price": 87.05,
+     "net_pct_if_sold": -16.7
     },
     {
      "acct": "A",
@@ -44,8 +44,8 @@
      "entry_rule": "收盤",
      "entry_price": 60.1,
      "weight_pct": 5.0,
-     "last_price": 60.1,
-     "net_pct_if_sold": -0.58
+     "last_price": 58.4,
+     "net_pct_if_sold": -3.4
     },
     {
      "acct": "A",
@@ -57,8 +57,8 @@
      "entry_rule": "收盤",
      "entry_price": 339.0,
      "weight_pct": 4.99,
-     "last_price": 339.0,
-     "net_pct_if_sold": -0.58
+     "last_price": 327.5,
+     "net_pct_if_sold": -3.96
     },
     {
      "acct": "A",
@@ -70,8 +70,8 @@
      "entry_rule": "收盤",
      "entry_price": 95.4,
      "weight_pct": 5.0,
-     "last_price": 95.4,
-     "net_pct_if_sold": -0.58
+     "last_price": 87.5,
+     "net_pct_if_sold": -8.82
     },
     {
      "acct": "A",
@@ -83,8 +83,8 @@
      "entry_rule": "收盤",
      "entry_price": 59.9,
      "weight_pct": 5.0,
-     "last_price": 59.9,
-     "net_pct_if_sold": -0.58
+     "last_price": 57.8,
+     "net_pct_if_sold": -4.07
     },
     {
      "acct": "A",
@@ -96,8 +96,8 @@
      "entry_rule": "收盤",
      "entry_price": 170.5,
      "weight_pct": 4.99,
-     "last_price": 170.5,
-     "net_pct_if_sold": -0.58
+     "last_price": 172.5,
+     "net_pct_if_sold": 0.58
     }
    ],
    "closed": [
@@ -180,74 +180,9 @@
   "B": {
    "name": "B：只做訊號",
    "desc": "不放 0050；每檔 10%（最多 10 檔），沒用到的現金閒置",
-   "total_pct": -10.05,
-   "vs_0050_pp": 7.51,
+   "total_pct": -13.087,
+   "vs_0050_pp": 3.612,
    "open": [
-    {
-     "acct": "B",
-     "code": "2330",
-     "name": "台積電",
-     "rule": "④",
-     "batch": "2026Q3季報",
-     "entry_date": "2026-11-17",
-     "entry_rule": "開盤",
-     "entry_price": 2195.0,
-     "weight_pct": 9.89,
-     "last_price": 2010.0,
-     "net_pct_if_sold": -8.64
-    },
-    {
-     "acct": "B",
-     "code": "8112",
-     "name": "至上",
-     "rule": "④",
-     "batch": "2026Q3季報",
-     "entry_date": "2026-11-17",
-     "entry_rule": "開盤",
-     "entry_price": 76.5,
-     "weight_pct": 10.0,
-     "last_price": 74.9,
-     "net_pct_if_sold": -2.66
-    },
-    {
-     "acct": "B",
-     "code": "2344",
-     "name": "華邦電",
-     "rule": "④",
-     "batch": "2026Q3季報",
-     "entry_date": "2026-11-17",
-     "entry_rule": "開盤",
-     "entry_price": 108.5,
-     "weight_pct": 10.0,
-     "last_price": 101.0,
-     "net_pct_if_sold": -5.62
-    },
-    {
-     "acct": "B",
-     "code": "2408",
-     "name": "南亞科",
-     "rule": "④",
-     "batch": "2026Q3季報",
-     "entry_date": "2026-11-17",
-     "entry_rule": "開盤",
-     "entry_price": 318.0,
-     "weight_pct": 10.0,
-     "last_price": 303.0,
-     "net_pct_if_sold": -5.27
-    },
-    {
-     "acct": "B",
-     "code": "2337",
-     "name": "旺宏",
-     "rule": "④",
-     "batch": "2026Q3季報",
-     "entry_date": "2026-11-17",
-     "entry_rule": "開盤",
-     "entry_price": 69.5,
-     "weight_pct": 9.99,
-     "last_price": 61.4,
-     "net_pct_if_sold": -12.17
-    },
     {
      "acct": "B",
      "code": "2355",
@@ -258,8 +193,8 @@
      "entry_rule": "收盤",
      "entry_price": 60.1,
      "weight_pct": 10.0,
-     "last_price": 60.1,
-     "net_pct_if_sold": -0.58
+     "last_price": 58.4,
+     "net_pct_if_sold": -3.4
     },
     {
      "acct": "B",
@@ -271,8 +206,8 @@
      "entry_rule": "收盤",
      "entry_price": 339.0,
      "weight_pct": 9.98,
-     "last_price": 339.0,
-     "net_pct_if_sold": -0.58
+     "last_price": 327.5,
+     "net_pct_if_sold": -3.96
     },
     {
      "acct": "B",
@@ -284,8 +219,8 @@
      "entry_rule": "收盤",
      "entry_price": 95.4,
      "weight_pct": 9.99,
-     "last_price": 95.4,
-     "net_pct_if_sold": -0.58
+     "last_price": 87.5,
+     "net_pct_if_sold": -8.82
     },
     {
      "acct": "B",
@@ -297,8 +232,8 @@
      "entry_rule": "收盤",
      "entry_price": 59.9,
      "weight_pct": 10.0,
-     "last_price": 59.9,
-     "net_pct_if_sold": -0.58
+     "last_price": 57.8,
+     "net_pct_if_sold": -4.07
     },
     {
      "acct": "B",
@@ -310,8 +245,8 @@
      "entry_rule": "收盤",
      "entry_price": 170.5,
      "weight_pct": 4.0,
-     "last_price": 170.5,
-     "net_pct_if_sold": -0.58
+     "last_price": 172.5,
+     "net_pct_if_sold": 0.58
     }
    ],
    "closed": [
@@ -384,20 +319,90 @@
      "exit_date": "2026-12-08",
      "exit_price": 61.8,
      "net_pct": -16.41
+    },
+    {
+     "acct": "B",
+     "code": "2330",
+     "name": "台積電",
+     "rule": "④",
+     "batch": "2026Q3季報",
+     "entry_date": "2026-11-17",
+     "entry_rule": "開盤",
+     "entry_price": 2195.0,
+     "weight_pct": 9.89,
+     "exit_date": "2026-12-14",
+     "exit_price": 2050.0,
+     "net_pct": -7.15
+    },
+    {
+     "acct": "B",
+     "code": "8112",
+     "name": "至上",
+     "rule": "④",
+     "batch": "2026Q3季報",
+     "entry_date": "2026-11-17",
+     "entry_rule": "開盤",
+     "entry_price": 76.5,
+     "weight_pct": 10.0,
+     "exit_date": "2026-12-14",
+     "exit_price": 74.4,
+     "net_pct": -3.31
+    },
+    {
+     "acct": "B",
+     "code": "2344",
+     "name": "華邦電",
+     "rule": "④",
+     "batch": "2026Q3季報",
+     "entry_date": "2026-11-17",
+     "entry_rule": "開盤",
+     "entry_price": 108.5,
+     "weight_pct": 10.0,
+     "exit_date": "2026-12-14",
+     "exit_price": 96.4,
+     "net_pct": -11.67
+    },
+    {
+     "acct": "B",
+     "code": "2408",
+     "name": "南亞科",
+     "rule": "④",
+     "batch": "2026Q3季報",
+     "entry_date": "2026-11-17",
+     "entry_rule": "開盤",
+     "entry_price": 318.0,
+     "weight_pct": 10.0,
+     "exit_date": "2026-12-14",
+     "exit_price": 286.5,
+     "net_pct": -10.43
+    },
+    {
+     "acct": "B",
+     "code": "2337",
+     "name": "旺宏",
+     "rule": "④",
+     "batch": "2026Q3季報",
+     "entry_date": "2026-11-17",
+     "entry_rule": "開盤",
+     "entry_price": 69.5,
+     "weight_pct": 9.99,
+     "exit_date": "2026-12-14",
+     "exit_price": 58.1,
+     "net_pct": -16.89
     }
    ],
-   "n_closed": 5,
-   "win_rate_pct": 20.0,
-   "avg_net_pct": -12.74,
-   "cash_pct": 0.0
+   "n_closed": 10,
+   "win_rate_pct": 10.0,
+   "avg_net_pct": -11.32,
+   "cash_pct": 44.95
   },
   "C": {
    "name": "創新高＋營收（換股日進場・每檔 10%）",
    "desc": "FinLab「創新高＋營收」：每月營收公布後（10 日起第一個交易日收盤）選上市股中 20 日新高＋近 3 月營收創 12 個月新高＋YoY>10%＋RSI>50＋均量>300 張，YoY 前 10 檔；隔天開盤買、下個月換股日開盤換；每檔 10%、最多 10 檔、其餘現金；對照 0050 從 11/03 收盤起",
    "start": "2026-11-03",
-   "total_pct": -9.567,
-   "b0050_pct": -14.693,
-   "vs_0050_pp": 5.126,
+   "total_pct": -10.783,
+   "b0050_pct": -13.802,
+   "vs_0050_pp": 3.019,
    "open": [
     {
      "acct": "C",
@@ -411,9 +416,9 @@
      "weight_pct": 9.99,
      "rank": 2,
      "yoy_pct": 59.96,
-     "last_price": 337.5,
-     "net_pct_if_sold": 13.35,
-     "cur_weight_pct": 12.52
+     "last_price": 343.0,
+     "net_pct_if_sold": 15.2,
+     "cur_weight_pct": 12.9
     },
     {
      "acct": "C",
@@ -427,8 +432,8 @@
      "weight_pct": 9.43,
      "rank": 1,
      "yoy_pct": 21143.85,
-     "last_price": 17.9,
-     "net_pct_if_sold": -4.07,
+     "last_price": 17.65,
+     "net_pct_if_sold": -5.41,
      "cur_weight_pct": 10.0
     },
     {
@@ -443,9 +448,9 @@
      "weight_pct": 9.41,
      "rank": 2,
      "yoy_pct": 109.94,
-     "last_price": 166.5,
-     "net_pct_if_sold": -2.63,
-     "cur_weight_pct": 10.14
+     "last_price": 155.5,
+     "net_pct_if_sold": -9.06,
+     "cur_weight_pct": 9.6
     },
     {
      "acct": "C",
@@ -459,9 +464,9 @@
      "weight_pct": 9.42,
      "rank": 3,
      "yoy_pct": 106.31,
-     "last_price": 68.7,
-     "net_pct_if_sold": -2.01,
-     "cur_weight_pct": 10.21
+     "last_price": 69.2,
+     "net_pct_if_sold": -1.3,
+     "cur_weight_pct": 10.42
     },
     {
      "acct": "C",
@@ -475,9 +480,9 @@
      "weight_pct": 9.39,
      "rank": 4,
      "yoy_pct": 97.54,
-     "last_price": 649.0,
-     "net_pct_if_sold": -1.65,
-     "cur_weight_pct": 10.22
+     "last_price": 676.0,
+     "net_pct_if_sold": 2.45,
+     "cur_weight_pct": 10.79
     },
     {
      "acct": "C",
@@ -491,9 +496,9 @@
      "weight_pct": 9.43,
      "rank": 5,
      "yoy_pct": 86.88,
-     "last_price": 24.6,
-     "net_pct_if_sold": -2.56,
-     "cur_weight_pct": 10.16
+     "last_price": 23.95,
+     "net_pct_if_sold": -5.14,
+     "cur_weight_pct": 10.02
     },
     {
      "acct": "C",
@@ -507,9 +512,9 @@
      "weight_pct": 9.41,
      "rank": 6,
      "yoy_pct": 84.02,
-     "last_price": 230.5,
-     "net_pct_if_sold": -9.07,
-     "cur_weight_pct": 9.47
+     "last_price": 224.5,
+     "net_pct_if_sold": -11.43,
+     "cur_weight_pct": 9.34
     },
     {
      "acct": "C",
@@ -523,9 +528,9 @@
      "weight_pct": 9.42,
      "rank": 8,
      "yoy_pct": 50.81,
-     "last_price": 128.5,
-     "net_pct_if_sold": 0.2,
-     "cur_weight_pct": 10.44
+     "last_price": 123.0,
+     "net_pct_if_sold": -4.09,
+     "cur_weight_pct": 10.13
     },
     {
      "acct": "C",
@@ -539,9 +544,9 @@
      "weight_pct": 9.42,
      "rank": 9,
      "yoy_pct": 35.34,
-     "last_price": 296.5,
-     "net_pct_if_sold": 0.26,
-     "cur_weight_pct": 10.45
+     "last_price": 290.5,
+     "net_pct_if_sold": -1.77,
+     "cur_weight_pct": 10.37
     },
     {
      "acct": "C",
@@ -555,9 +560,9 @@
      "weight_pct": 5.89,
      "rank": 10,
      "yoy_pct": 34.26,
-     "last_price": 87.9,
-     "net_pct_if_sold": -1.81,
-     "cur_weight_pct": 6.4
+     "last_price": 87.0,
+     "net_pct_if_sold": -2.82,
+     "cur_weight_pct": 6.42
     }
    ],
    "closed": [
@@ -897,6 +902,14 @@
    "b0050": -17.56,
    "C": -9.567,
    "b0050_C": -14.693
+  },
+  {
+   "date": "2026-12-14",
+   "A": -15.019,
+   "B": -13.087,
+   "b0050": -16.699,
+   "C": -10.783,
+   "b0050_C": -13.802
   }
  ],
  "skipped": [
