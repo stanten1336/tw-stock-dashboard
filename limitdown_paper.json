@@ -1,11 +1,11 @@
 {
  "name": "連續跌停開板紙上帳戶",
  "start": "2026-11-06",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "state": "ok",
- "total_pct": -16.664,
- "b0050_pct": -3.596,
- "vs_0050_pp": -13.068,
+ "total_pct": -17.944,
+ "b0050_pct": -5.866,
+ "vs_0050_pp": -12.078,
  "cash_pct": 48.62,
  "open": [
   {
@@ -14,11 +14,11 @@
    "signal_date": "2026-11-18",
    "entry_date": "2026-11-19",
    "entry_price": 64.7,
-   "weight_pct": 7.95,
-   "last_price": 57.8,
-   "net_pct_if_sold": -11.19,
-   "days_held": 18,
-   "days_left": 2
+   "weight_pct": 7.44,
+   "last_price": 54.1,
+   "net_pct_if_sold": -16.87,
+   "days_held": 19,
+   "days_left": 1
   },
   {
    "code": "4526",
@@ -26,11 +26,11 @@
    "signal_date": "2026-11-18",
    "entry_date": "2026-11-19",
    "entry_price": 43.05,
-   "weight_pct": 7.1,
-   "last_price": 34.35,
-   "net_pct_if_sold": -20.68,
-   "days_held": 18,
-   "days_left": 2
+   "weight_pct": 6.92,
+   "last_price": 33.5,
+   "net_pct_if_sold": -22.64,
+   "days_held": 19,
+   "days_left": 1
   },
   {
    "code": "2492",
@@ -38,11 +38,11 @@
    "signal_date": "2026-11-18",
    "entry_date": "2026-11-19",
    "entry_price": 226.5,
-   "weight_pct": 8.13,
-   "last_price": 207.5,
-   "net_pct_if_sold": -8.92,
-   "days_held": 18,
-   "days_left": 2
+   "weight_pct": 8.33,
+   "last_price": 212.5,
+   "net_pct_if_sold": -6.73,
+   "days_held": 19,
+   "days_left": 1
   },
   {
    "code": "3037",
@@ -50,11 +50,11 @@
    "signal_date": "2026-11-18",
    "entry_date": "2026-11-19",
    "entry_price": 651.0,
-   "weight_pct": 8.23,
-   "last_price": 605.0,
-   "net_pct_if_sold": -7.61,
-   "days_held": 18,
-   "days_left": 2
+   "weight_pct": 7.67,
+   "last_price": 564.0,
+   "net_pct_if_sold": -13.87,
+   "days_held": 19,
+   "days_left": 1
   },
   {
    "code": "3189",
@@ -62,11 +62,11 @@
    "signal_date": "2026-11-18",
    "entry_date": "2026-11-19",
    "entry_price": 556.0,
-   "weight_pct": 3.43,
-   "last_price": 418.0,
-   "net_pct_if_sold": -25.26,
-   "days_held": 18,
-   "days_left": 2
+   "weight_pct": 3.19,
+   "last_price": 389.0,
+   "net_pct_if_sold": -30.44,
+   "days_held": 19,
+   "days_left": 1
   },
   {
    "code": "4927",
@@ -75,10 +75,10 @@
    "entry_date": "2026-11-19",
    "entry_price": 45.6,
    "weight_pct": 0.03,
-   "last_price": 34.15,
-   "net_pct_if_sold": -25.55,
-   "days_held": 18,
-   "days_left": 2
+   "last_price": 31.95,
+   "net_pct_if_sold": -30.34,
+   "days_held": 19,
+   "days_left": 1
   },
   {
    "code": "6112",
@@ -87,10 +87,10 @@
    "entry_date": "2026-11-23",
    "entry_price": 40.0,
    "weight_pct": 0.0,
-   "last_price": 47.2,
-   "net_pct_if_sold": 17.3,
-   "days_held": 16,
-   "days_left": 4
+   "last_price": 45.55,
+   "net_pct_if_sold": 13.2,
+   "days_held": 17,
+   "days_left": 3
   }
  ],
  "closed": [
@@ -159,16 +159,16 @@
  "win_rate_pct": 0.0,
  "avg_net_pct": -18.71,
  "watch": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "list": [],
   "mkt": {
-   "r20_pct": -9.75,
-   "close": 87.05,
-   "ma60": 102.4742,
+   "r20_pct": -9.57,
+   "close": 85.0,
+   "ma60": 102.12,
    "and_ok": true,
    "ok": true,
    "why": null,
-   "data_asof": "2026-12-14"
+   "data_asof": "2026-12-15"
   },
   "base_n": null
  },
@@ -314,6 +314,11 @@
    "date": "2026-12-14",
    "pct": -16.664,
    "b0050": -3.596
+  },
+  {
+   "date": "2026-12-15",
+   "pct": -17.944,
+   "b0050": -5.866
   }
  ],
  "skipped": [
@@ -574,11 +579,11 @@
  "crash_and": {
   "name": "大盤急跌＋跌停開板紙上帳戶",
   "start": "2026-11-06",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "state": "ok",
-  "total_pct": -16.664,
-  "b0050_pct": -9.34,
-  "vs_0050_pp": -7.324,
+  "total_pct": -17.944,
+  "b0050_pct": -11.475,
+  "vs_0050_pp": -6.469,
   "cash_pct": 48.62,
   "open": [
    {
@@ -587,11 +592,11 @@
     "signal_date": "2026-11-18",
     "entry_date": "2026-11-19",
     "entry_price": 64.7,
-    "weight_pct": 7.95,
-    "last_price": 57.8,
-    "net_pct_if_sold": -11.19,
-    "days_held": 18,
-    "days_left": 2
+    "weight_pct": 7.44,
+    "last_price": 54.1,
+    "net_pct_if_sold": -16.87,
+    "days_held": 19,
+    "days_left": 1
    },
    {
     "code": "4526",
@@ -599,11 +604,11 @@
     "signal_date": "2026-11-18",
     "entry_date": "2026-11-19",
     "entry_price": 43.05,
-    "weight_pct": 7.1,
-    "last_price": 34.35,
-    "net_pct_if_sold": -20.68,
-    "days_held": 18,
-    "days_left": 2
+    "weight_pct": 6.92,
+    "last_price": 33.5,
+    "net_pct_if_sold": -22.64,
+    "days_held": 19,
+    "days_left": 1
    },
    {
     "code": "2492",
@@ -611,11 +616,11 @@
     "signal_date": "2026-11-18",
     "entry_date": "2026-11-19",
     "entry_price": 226.5,
-    "weight_pct": 8.13,
-    "last_price": 207.5,
-    "net_pct_if_sold": -8.92,
-    "days_held": 18,
-    "days_left": 2
+    "weight_pct": 8.33,
+    "last_price": 212.5,
+    "net_pct_if_sold": -6.73,
+    "days_held": 19,
+    "days_left": 1
    },
    {
     "code": "3037",
@@ -623,11 +628,11 @@
     "signal_date": "2026-11-18",
     "entry_date": "2026-11-19",
     "entry_price": 651.0,
-    "weight_pct": 8.23,
-    "last_price": 605.0,
-    "net_pct_if_sold": -7.61,
-    "days_held": 18,
-    "days_left": 2
+    "weight_pct": 7.67,
+    "last_price": 564.0,
+    "net_pct_if_sold": -13.87,
+    "days_held": 19,
+    "days_left": 1
    },
    {
     "code": "3189",
@@ -635,11 +640,11 @@
     "signal_date": "2026-11-18",
     "entry_date": "2026-11-19",
     "entry_price": 556.0,
-    "weight_pct": 3.43,
-    "last_price": 418.0,
-    "net_pct_if_sold": -25.26,
-    "days_held": 18,
-    "days_left": 2
+    "weight_pct": 3.19,
+    "last_price": 389.0,
+    "net_pct_if_sold": -30.44,
+    "days_held": 19,
+    "days_left": 1
    },
    {
     "code": "4927",
@@ -648,10 +653,10 @@
     "entry_date": "2026-11-19",
     "entry_price": 45.6,
     "weight_pct": 0.03,
-    "last_price": 34.15,
-    "net_pct_if_sold": -25.55,
-    "days_held": 18,
-    "days_left": 2
+    "last_price": 31.95,
+    "net_pct_if_sold": -30.34,
+    "days_held": 19,
+    "days_left": 1
    },
    {
     "code": "6112",
@@ -660,10 +665,10 @@
     "entry_date": "2026-11-23",
     "entry_price": 40.0,
     "weight_pct": 0.0,
-    "last_price": 47.2,
-    "net_pct_if_sold": 17.3,
-    "days_held": 16,
-    "days_left": 4
+    "last_price": 45.55,
+    "net_pct_if_sold": 13.2,
+    "days_held": 17,
+    "days_left": 3
    }
   ],
   "closed": [
@@ -732,16 +737,16 @@
   "win_rate_pct": 0.0,
   "avg_net_pct": -18.71,
   "watch": {
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "list": [],
    "mkt": {
-    "r20_pct": -9.75,
-    "close": 87.05,
-    "ma60": 102.4742,
+    "r20_pct": -9.57,
+    "close": 85.0,
+    "ma60": 102.12,
     "and_ok": true,
     "ok": true,
     "why": null,
-    "data_asof": "2026-12-14"
+    "data_asof": "2026-12-15"
    },
    "base_n": 0
   },
@@ -882,6 +887,11 @@
     "date": "2026-12-14",
     "pct": -16.664,
     "b0050": -9.34
+   },
+   {
+    "date": "2026-12-15",
+    "pct": -17.944,
+    "b0050": -11.475
    }
   ],
   "skipped": [
