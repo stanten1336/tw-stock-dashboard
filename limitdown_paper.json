@@ -1,85 +1,13 @@
 {
  "name": "連續跌停開板紙上帳戶",
  "start": "2026-11-06",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "state": "ok",
- "total_pct": -17.944,
- "b0050_pct": -5.866,
- "vs_0050_pp": -12.078,
- "cash_pct": 48.62,
+ "total_pct": -17.276,
+ "b0050_pct": -4.205,
+ "vs_0050_pp": -13.071,
+ "cash_pct": 82.72,
  "open": [
-  {
-   "code": "1802",
-   "name": "台玻",
-   "signal_date": "2026-11-18",
-   "entry_date": "2026-11-19",
-   "entry_price": 64.7,
-   "weight_pct": 7.44,
-   "last_price": 54.1,
-   "net_pct_if_sold": -16.87,
-   "days_held": 19,
-   "days_left": 1
-  },
-  {
-   "code": "4526",
-   "name": "東台",
-   "signal_date": "2026-11-18",
-   "entry_date": "2026-11-19",
-   "entry_price": 43.05,
-   "weight_pct": 6.92,
-   "last_price": 33.5,
-   "net_pct_if_sold": -22.64,
-   "days_held": 19,
-   "days_left": 1
-  },
-  {
-   "code": "2492",
-   "name": "華新科",
-   "signal_date": "2026-11-18",
-   "entry_date": "2026-11-19",
-   "entry_price": 226.5,
-   "weight_pct": 8.33,
-   "last_price": 212.5,
-   "net_pct_if_sold": -6.73,
-   "days_held": 19,
-   "days_left": 1
-  },
-  {
-   "code": "3037",
-   "name": "欣興",
-   "signal_date": "2026-11-18",
-   "entry_date": "2026-11-19",
-   "entry_price": 651.0,
-   "weight_pct": 7.67,
-   "last_price": 564.0,
-   "net_pct_if_sold": -13.87,
-   "days_held": 19,
-   "days_left": 1
-  },
-  {
-   "code": "3189",
-   "name": "景碩",
-   "signal_date": "2026-11-18",
-   "entry_date": "2026-11-19",
-   "entry_price": 556.0,
-   "weight_pct": 3.19,
-   "last_price": 389.0,
-   "net_pct_if_sold": -30.44,
-   "days_held": 19,
-   "days_left": 1
-  },
-  {
-   "code": "4927",
-   "name": "泰鼎-KY",
-   "signal_date": "2026-11-18",
-   "entry_date": "2026-11-19",
-   "entry_price": 45.6,
-   "weight_pct": 0.03,
-   "last_price": 31.95,
-   "net_pct_if_sold": -30.34,
-   "days_held": 19,
-   "days_left": 1
-  },
   {
    "code": "6112",
    "name": "邁達特",
@@ -87,10 +15,10 @@
    "entry_date": "2026-11-23",
    "entry_price": 40.0,
    "weight_pct": 0.0,
-   "last_price": 45.55,
-   "net_pct_if_sold": 13.2,
-   "days_held": 17,
-   "days_left": 3
+   "last_price": 45.15,
+   "net_pct_if_sold": 12.21,
+   "days_held": 18,
+   "days_left": 2
   }
  ],
  "closed": [
@@ -153,22 +81,82 @@
    "exit_date": "2026-12-08",
    "exit_price": 111.5,
    "net_pct": -16.66
+  },
+  {
+   "code": "1802",
+   "name": "台玻",
+   "signal_date": "2026-11-18",
+   "entry_date": "2026-11-19",
+   "entry_price": 64.7,
+   "exit_date": "2026-12-16",
+   "exit_price": 53.3,
+   "net_pct": -18.1
+  },
+  {
+   "code": "4526",
+   "name": "東台",
+   "signal_date": "2026-11-18",
+   "entry_date": "2026-11-19",
+   "entry_price": 43.05,
+   "exit_date": "2026-12-16",
+   "exit_price": 33.2,
+   "net_pct": -23.33
+  },
+  {
+   "code": "2492",
+   "name": "華新科",
+   "signal_date": "2026-11-18",
+   "entry_date": "2026-11-19",
+   "entry_price": 226.5,
+   "exit_date": "2026-12-16",
+   "exit_price": 219.0,
+   "net_pct": -3.88
+  },
+  {
+   "code": "3037",
+   "name": "欣興",
+   "signal_date": "2026-11-18",
+   "entry_date": "2026-11-19",
+   "entry_price": 651.0,
+   "exit_date": "2026-12-16",
+   "exit_price": 597.0,
+   "net_pct": -8.83
+  },
+  {
+   "code": "3189",
+   "name": "景碩",
+   "signal_date": "2026-11-18",
+   "entry_date": "2026-11-19",
+   "entry_price": 556.0,
+   "exit_date": "2026-12-16",
+   "exit_price": 406.0,
+   "net_pct": -27.4
+  },
+  {
+   "code": "4927",
+   "name": "泰鼎-KY",
+   "signal_date": "2026-11-18",
+   "entry_date": "2026-11-19",
+   "entry_price": 45.6,
+   "exit_date": "2026-12-16",
+   "exit_price": 32.75,
+   "net_pct": -28.6
   }
  ],
- "n_closed": 6,
+ "n_closed": 12,
  "win_rate_pct": 0.0,
- "avg_net_pct": -18.71,
+ "avg_net_pct": -18.54,
  "watch": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "list": [],
   "mkt": {
-   "r20_pct": -9.57,
-   "close": 85.0,
-   "ma60": 102.12,
+   "r20_pct": -8.08,
+   "close": 86.5,
+   "ma60": 101.78,
    "and_ok": true,
    "ok": true,
    "why": null,
-   "data_asof": "2026-12-15"
+   "data_asof": "2026-12-16"
   },
   "base_n": null
  },
@@ -319,6 +307,11 @@
    "date": "2026-12-15",
    "pct": -17.944,
    "b0050": -5.866
+  },
+  {
+   "date": "2026-12-16",
+   "pct": -17.276,
+   "b0050": -4.205
   }
  ],
  "skipped": [
@@ -579,85 +572,13 @@
  "crash_and": {
   "name": "大盤急跌＋跌停開板紙上帳戶",
   "start": "2026-11-06",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "state": "ok",
-  "total_pct": -17.944,
-  "b0050_pct": -11.475,
-  "vs_0050_pp": -6.469,
-  "cash_pct": 48.62,
+  "total_pct": -17.276,
+  "b0050_pct": -9.913,
+  "vs_0050_pp": -7.363,
+  "cash_pct": 82.72,
   "open": [
-   {
-    "code": "1802",
-    "name": "台玻",
-    "signal_date": "2026-11-18",
-    "entry_date": "2026-11-19",
-    "entry_price": 64.7,
-    "weight_pct": 7.44,
-    "last_price": 54.1,
-    "net_pct_if_sold": -16.87,
-    "days_held": 19,
-    "days_left": 1
-   },
-   {
-    "code": "4526",
-    "name": "東台",
-    "signal_date": "2026-11-18",
-    "entry_date": "2026-11-19",
-    "entry_price": 43.05,
-    "weight_pct": 6.92,
-    "last_price": 33.5,
-    "net_pct_if_sold": -22.64,
-    "days_held": 19,
-    "days_left": 1
-   },
-   {
-    "code": "2492",
-    "name": "華新科",
-    "signal_date": "2026-11-18",
-    "entry_date": "2026-11-19",
-    "entry_price": 226.5,
-    "weight_pct": 8.33,
-    "last_price": 212.5,
-    "net_pct_if_sold": -6.73,
-    "days_held": 19,
-    "days_left": 1
-   },
-   {
-    "code": "3037",
-    "name": "欣興",
-    "signal_date": "2026-11-18",
-    "entry_date": "2026-11-19",
-    "entry_price": 651.0,
-    "weight_pct": 7.67,
-    "last_price": 564.0,
-    "net_pct_if_sold": -13.87,
-    "days_held": 19,
-    "days_left": 1
-   },
-   {
-    "code": "3189",
-    "name": "景碩",
-    "signal_date": "2026-11-18",
-    "entry_date": "2026-11-19",
-    "entry_price": 556.0,
-    "weight_pct": 3.19,
-    "last_price": 389.0,
-    "net_pct_if_sold": -30.44,
-    "days_held": 19,
-    "days_left": 1
-   },
-   {
-    "code": "4927",
-    "name": "泰鼎-KY",
-    "signal_date": "2026-11-18",
-    "entry_date": "2026-11-19",
-    "entry_price": 45.6,
-    "weight_pct": 0.03,
-    "last_price": 31.95,
-    "net_pct_if_sold": -30.34,
-    "days_held": 19,
-    "days_left": 1
-   },
    {
     "code": "6112",
     "name": "邁達特",
@@ -665,10 +586,10 @@
     "entry_date": "2026-11-23",
     "entry_price": 40.0,
     "weight_pct": 0.0,
-    "last_price": 45.55,
-    "net_pct_if_sold": 13.2,
-    "days_held": 17,
-    "days_left": 3
+    "last_price": 45.15,
+    "net_pct_if_sold": 12.21,
+    "days_held": 18,
+    "days_left": 2
    }
   ],
   "closed": [
@@ -731,22 +652,82 @@
     "exit_date": "2026-12-08",
     "exit_price": 111.5,
     "net_pct": -16.66
+   },
+   {
+    "code": "1802",
+    "name": "台玻",
+    "signal_date": "2026-11-18",
+    "entry_date": "2026-11-19",
+    "entry_price": 64.7,
+    "exit_date": "2026-12-16",
+    "exit_price": 53.3,
+    "net_pct": -18.1
+   },
+   {
+    "code": "4526",
+    "name": "東台",
+    "signal_date": "2026-11-18",
+    "entry_date": "2026-11-19",
+    "entry_price": 43.05,
+    "exit_date": "2026-12-16",
+    "exit_price": 33.2,
+    "net_pct": -23.33
+   },
+   {
+    "code": "2492",
+    "name": "華新科",
+    "signal_date": "2026-11-18",
+    "entry_date": "2026-11-19",
+    "entry_price": 226.5,
+    "exit_date": "2026-12-16",
+    "exit_price": 219.0,
+    "net_pct": -3.88
+   },
+   {
+    "code": "3037",
+    "name": "欣興",
+    "signal_date": "2026-11-18",
+    "entry_date": "2026-11-19",
+    "entry_price": 651.0,
+    "exit_date": "2026-12-16",
+    "exit_price": 597.0,
+    "net_pct": -8.83
+   },
+   {
+    "code": "3189",
+    "name": "景碩",
+    "signal_date": "2026-11-18",
+    "entry_date": "2026-11-19",
+    "entry_price": 556.0,
+    "exit_date": "2026-12-16",
+    "exit_price": 406.0,
+    "net_pct": -27.4
+   },
+   {
+    "code": "4927",
+    "name": "泰鼎-KY",
+    "signal_date": "2026-11-18",
+    "entry_date": "2026-11-19",
+    "entry_price": 45.6,
+    "exit_date": "2026-12-16",
+    "exit_price": 32.75,
+    "net_pct": -28.6
    }
   ],
-  "n_closed": 6,
+  "n_closed": 12,
   "win_rate_pct": 0.0,
-  "avg_net_pct": -18.71,
+  "avg_net_pct": -18.54,
   "watch": {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "list": [],
    "mkt": {
-    "r20_pct": -9.57,
-    "close": 85.0,
-    "ma60": 102.12,
+    "r20_pct": -8.08,
+    "close": 86.5,
+    "ma60": 101.78,
     "and_ok": true,
     "ok": true,
     "why": null,
-    "data_asof": "2026-12-15"
+    "data_asof": "2026-12-16"
    },
    "base_n": 0
   },
@@ -892,6 +873,11 @@
     "date": "2026-12-15",
     "pct": -17.944,
     "b0050": -11.475
+   },
+   {
+    "date": "2026-12-16",
+    "pct": -17.276,
+    "b0050": -9.913
    }
   ],
   "skipped": [
