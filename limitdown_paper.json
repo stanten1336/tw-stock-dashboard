@@ -1,11 +1,11 @@
 {
  "name": "連續跌停開板紙上帳戶",
  "start": "2026-11-06",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "state": "ok",
- "total_pct": -17.276,
- "b0050_pct": -4.205,
- "vs_0050_pp": -13.071,
+ "total_pct": -17.275,
+ "b0050_pct": -0.384,
+ "vs_0050_pp": -16.891,
  "cash_pct": 82.72,
  "open": [
   {
@@ -15,10 +15,10 @@
    "entry_date": "2026-11-23",
    "entry_price": 40.0,
    "weight_pct": 0.0,
-   "last_price": 45.15,
-   "net_pct_if_sold": 12.21,
-   "days_held": 18,
-   "days_left": 2
+   "last_price": 47.0,
+   "net_pct_if_sold": 16.8,
+   "days_held": 19,
+   "days_left": 1
   }
  ],
  "closed": [
@@ -147,16 +147,16 @@
  "win_rate_pct": 0.0,
  "avg_net_pct": -18.54,
  "watch": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "list": [],
   "mkt": {
-   "r20_pct": -8.08,
-   "close": 86.5,
-   "ma60": 101.78,
-   "and_ok": true,
+   "r20_pct": -0.28,
+   "close": 89.95,
+   "ma60": 101.4783,
+   "and_ok": false,
    "ok": true,
    "why": null,
-   "data_asof": "2026-12-16"
+   "data_asof": "2026-12-17"
   },
   "base_n": null
  },
@@ -312,6 +312,11 @@
    "date": "2026-12-16",
    "pct": -17.276,
    "b0050": -4.205
+  },
+  {
+   "date": "2026-12-17",
+   "pct": -17.275,
+   "b0050": -0.384
   }
  ],
  "skipped": [
@@ -572,11 +577,11 @@
  "crash_and": {
   "name": "大盤急跌＋跌停開板紙上帳戶",
   "start": "2026-11-06",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "state": "ok",
-  "total_pct": -17.276,
-  "b0050_pct": -9.913,
-  "vs_0050_pp": -7.363,
+  "total_pct": -17.275,
+  "b0050_pct": -6.32,
+  "vs_0050_pp": -10.955,
   "cash_pct": 82.72,
   "open": [
    {
@@ -586,10 +591,10 @@
     "entry_date": "2026-11-23",
     "entry_price": 40.0,
     "weight_pct": 0.0,
-    "last_price": 45.15,
-    "net_pct_if_sold": 12.21,
-    "days_held": 18,
-    "days_left": 2
+    "last_price": 47.0,
+    "net_pct_if_sold": 16.8,
+    "days_held": 19,
+    "days_left": 1
    }
   ],
   "closed": [
@@ -718,16 +723,16 @@
   "win_rate_pct": 0.0,
   "avg_net_pct": -18.54,
   "watch": {
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "list": [],
    "mkt": {
-    "r20_pct": -8.08,
-    "close": 86.5,
-    "ma60": 101.78,
-    "and_ok": true,
+    "r20_pct": -0.28,
+    "close": 89.95,
+    "ma60": 101.4783,
+    "and_ok": false,
     "ok": true,
     "why": null,
-    "data_asof": "2026-12-16"
+    "data_asof": "2026-12-17"
    },
    "base_n": 0
   },
@@ -878,6 +883,11 @@
     "date": "2026-12-16",
     "pct": -17.276,
     "b0050": -9.913
+   },
+   {
+    "date": "2026-12-17",
+    "pct": -17.275,
+    "b0050": -6.32
    }
   ],
   "skipped": [

@@ -1,46 +1,100 @@
 {
- "built": "2026-12-17T06:09:15.485553+08:00",
+ "built": "2026-12-17T17:17:46.944990+08:00",
  "prediction": {
-  "date": "2026-12-16",
-  "made": "2026-12-17 06:09",
-  "close": 36866.52,
+  "date": "2026-12-17",
+  "made": "2026-12-17 17:17",
+  "close": 38267.23,
   "score": 1,
   "verdict": "中性",
   "conf": "低",
   "signals": [
    {
     "name": "台指期夜盤",
-    "val": "+2.53%（12/17 04:59）",
+    "val": "+0.76%（12/17 17:18）",
     "s": 1,
     "w": 2
    },
    {
     "name": "那斯達克期貨",
-    "val": "+3.17%（12/17 05:55）",
+    "val": "+2.60%（12/17 17:05）",
     "s": 1,
     "w": 1
    },
    {
     "name": "加權 vs 20 日線",
-    "val": "-5.1%",
+    "val": "-1.5%",
     "s": -1,
     "w": 1
    },
    {
     "name": "市場寬度",
-    "val": "28%",
-    "s": -1,
+    "val": "50%",
+    "s": 0,
     "w": 1
    },
    {
     "name": "外資當日",
-    "val": "+1 億",
-    "s": 0,
+    "val": "-96 億",
+    "s": -1,
     "w": 1
    }
   ]
  },
  "news": [
+  {
+   "title": "高盛預警：美國衰退機率上升至20% AI投資降溫+Fed升息拖累明年經濟",
+   "url": "https://news.cnyes.com/news/id/6696193",
+   "src": "鉅亨網",
+   "ts": "2026-12-17T09:15:14+08:00",
+   "cat": "央行",
+   "dir": -1,
+   "key": "20%",
+   "exp": {
+    "lab": "預期不明",
+    "actual": "20%",
+    "exp": null,
+    "prior": null,
+    "held": true,
+    "dissent": null,
+    "impact": "升息 → 資金成本上升，對高評價電子股不利"
+   }
+  },
+  {
+   "title": "〈台股盤後〉台積電領軍科技股上攻 大漲1400點站回3萬8關卡及5日線",
+   "url": "https://news.cnyes.com/news/id/6684692",
+   "src": "鉅亨網",
+   "ts": "2026-12-17T14:03:33+08:00",
+   "cat": "產業",
+   "dir": 1,
+   "key": "1400點",
+   "exp": {
+    "lab": "預期不明",
+    "actual": "1400點",
+    "exp": null,
+    "prior": null,
+    "held": false,
+    "dissent": null,
+    "impact": "對相關供應鏈偏多"
+   }
+  },
+  {
+   "title": "台股漲1400點收38267點 台積電收2090元",
+   "url": "https://money.udn.com/money/story/5607/9946057",
+   "src": "經濟日報",
+   "ts": "2026-12-17T13:54:43+08:00",
+   "cat": "產業",
+   "dir": 0,
+   "key": "1400點",
+   "exp": {
+    "lab": "預期不明",
+    "actual": "1400點",
+    "exp": null,
+    "prior": null,
+    "held": false,
+    "dissent": null,
+    "impact": "對台股影響有限"
+   }
+  },
   {
    "title": "AI行情疑慮升溫、外資賣台股逾3兆元 台灣央行陷升息兩難",
    "url": "https://news.cnyes.com/news/id/6694929",
@@ -58,78 +112,6 @@
     "dissent": null,
     "impact": "升息 → 資金成本上升，對高評價電子股不利"
    }
-  },
-  {
-   "title": "〈台股盤前要聞〉中信金斥資310億元取得安泰銀全數股權、電價續凍漲",
-   "url": "https://news.cnyes.com/news/id/6684687",
-   "src": "鉅亨網",
-   "ts": "2026-12-17T05:10:03+08:00",
-   "cat": "政策",
-   "dir": 0,
-   "key": "310億元",
-   "exp": {
-    "lab": "預期不明",
-    "actual": "310億元",
-    "exp": null,
-    "prior": null,
-    "held": false,
-    "dissent": null,
-    "impact": "對台股影響有限"
-   }
-  },
-  {
-   "title": "桃色醜聞衝擊輝達股價 黃仁勳身家蒸發逾3兆",
-   "url": "https://money.udn.com/money/story/123398/9945003",
-   "src": "經濟日報",
-   "ts": "2026-12-17T03:54:51+08:00",
-   "cat": "產業",
-   "dir": 0,
-   "key": "3兆",
-   "exp": {
-    "lab": "預期不明",
-    "actual": "3兆",
-    "exp": null,
-    "prior": null,
-    "held": false,
-    "dissent": null,
-    "impact": "對台股影響有限"
-   }
-  },
-  {
-   "title": "美警方追捕遭竊曳引車 尋獲價值66億輝達晶片",
-   "url": "https://money.udn.com/money/story/5599/9944997",
-   "src": "經濟日報",
-   "ts": "2026-12-17T03:00:30+08:00",
-   "cat": "產業",
-   "dir": 0,
-   "key": "66億",
-   "exp": {
-    "lab": "預期不明",
-    "actual": "66億",
-    "exp": null,
-    "prior": null,
-    "held": false,
-    "dissent": null,
-    "impact": "對台股影響有限"
-   }
-  },
-  {
-   "title": "蒸發近40億美元 川普家族加密幣事業大縮水",
-   "url": "https://money.udn.com/money/story/5599/9944764",
-   "src": "經濟日報",
-   "ts": "2026-12-17T02:06:06+08:00",
-   "cat": "政策",
-   "dir": 0,
-   "key": "40億美元",
-   "exp": {
-    "lab": "預期不明",
-    "actual": "40億美元",
-    "exp": null,
-    "prior": null,
-    "held": false,
-    "dissent": null,
-    "impact": "對台股影響有限"
-   }
   }
  ],
  "tape": [
@@ -145,9 +127,9 @@
   {
    "key": "NDX",
    "name": "Nasdaq",
-   "val": 23448.498046875,
-   "chg": 1.4804033509341785,
-   "chg_abs": 342.068359375,
+   "val": 23448.5,
+   "chg": 1.4804118036680025,
+   "chg_abs": 342.0703125,
    "date": "2026-12-16",
    "src": "Yahoo ^IXIC"
   },
@@ -172,19 +154,19 @@
   {
    "key": "TXN",
    "name": "台指期夜盤",
-   "val": 37849.0,
-   "chg": 2.53,
-   "chg_abs": 935.0,
-   "date": "12/17 04:59",
+   "val": 38828.0,
+   "chg": 0.76,
+   "chg_abs": 291.0,
+   "date": "12/17 17:18",
    "src": "期交所 MIS（盤後時段）"
   },
   {
    "key": "TWD",
    "name": "美元/台幣",
-   "val": 33.077999114990234,
-   "chg": 0.07079000561449611,
-   "chg_abs": 0.02339935302734375,
-   "date": "2026-12-16",
+   "val": 33.090999603271484,
+   "chg": -0.03897216279025173,
+   "chg_abs": -0.01290130615234375,
+   "date": "2026-12-17",
    "src": "Yahoo TWD=X"
   },
   {
@@ -208,16 +190,12 @@
  ],
  "regime": "空頭・高波動",
  "five": "空頭",
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "sentiment": {
-  "value": 63.0,
+  "value": 69.3,
   "zone": "偏多",
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "last5": [
-   [
-    "2026-12-09",
-    31.3
-   ],
    [
     "2026-12-10",
     31.6
@@ -228,15 +206,19 @@
    ],
    [
     "2026-12-14",
-    40.2
+    39.9
    ],
    [
     "2026-12-15",
-    51.1
+    51.0
    ],
    [
     "2026-12-16",
-    63.0
+    56.7
+   ],
+   [
+    "2026-12-17",
+    69.3
    ]
   ]
  },
@@ -300,28 +282,28 @@
   },
   {
    "name": "市場寬度（站上 20MA 比例）",
-   "val": "28%",
-   "lv": "red",
+   "val": "50%",
+   "lv": "yellow",
    "thr": "≥50% 綠；30～50% 黃；<30% 紅",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "note": "上市、20 日均成交 ≥ 5,000 萬、未還原收盤近似",
-   "short": "28%",
+   "short": "50%",
    "expl": "市場寬度：成交量夠大的股票中，站上自己 20 日均線的比例。寬度高於五成代表多數股票健康，適合做波段；低於四成就要小心，選股難度會變高，買錯的機率也比較大。",
-   "bar": "<div class=\"sbar\"><i style=\"left:0.0%;width:37.5%;background:#D33439\"></i><i style=\"left:37.5%;width:12.5%;background:#F7DB88\"></i><i style=\"left:50.0%;width:12.5%;background:#F7DB88\"></i><i style=\"left:62.5%;width:37.5%;background:#4BB462\"></i><b style=\"left:35.3%\"></b><em style=\"left:37.5%\">30</em><em style=\"left:50.0%\">40</em><em style=\"left:62.5%\">50</em></div>"
+   "bar": "<div class=\"sbar\"><i style=\"left:0.0%;width:37.5%;background:#D33439\"></i><i style=\"left:37.5%;width:12.5%;background:#F7DB88\"></i><i style=\"left:50.0%;width:12.5%;background:#F7DB88\"></i><i style=\"left:62.5%;width:37.5%;background:#4BB462\"></i><b style=\"left:62.0%\"></b><em style=\"left:37.5%\">30</em><em style=\"left:50.0%\">40</em><em style=\"left:62.5%\">50</em></div>"
   },
   {
    "name": "0050 對季線／半年線",
-   "val": "收盤 86.50｜60MA 101.78｜120MA 103.27",
+   "val": "收盤 89.95｜60MA 101.84｜120MA 103.30",
    "lv": "red",
    "thr": "兩條都在上 綠；只站上一條 黃；都跌破 紅",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "note": "",
    "short": "季↓ 半年↓"
   }
  ],
  "avoid": {
   "regime": "空頭",
-  "regime_date": "2026-12-16",
+  "regime_date": "2026-12-17",
   "index_rebalance": true,
   "january": false,
   "bear_no_exdiv": true,
