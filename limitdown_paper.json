@@ -1,26 +1,13 @@
 {
  "name": "連續跌停開板紙上帳戶",
  "start": "2026-11-06",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "state": "ok",
- "total_pct": -17.275,
- "b0050_pct": -0.384,
- "vs_0050_pp": -16.891,
+ "total_pct": -17.276,
+ "b0050_pct": -0.329,
+ "vs_0050_pp": -16.947,
  "cash_pct": 82.72,
- "open": [
-  {
-   "code": "6112",
-   "name": "邁達特",
-   "signal_date": "2026-11-20",
-   "entry_date": "2026-11-23",
-   "entry_price": 40.0,
-   "weight_pct": 0.0,
-   "last_price": 47.0,
-   "net_pct_if_sold": 16.8,
-   "days_held": 19,
-   "days_left": 1
-  }
- ],
+ "open": [],
  "closed": [
   {
    "code": "4720",
@@ -141,22 +128,32 @@
    "exit_date": "2026-12-16",
    "exit_price": 32.75,
    "net_pct": -28.6
+  },
+  {
+   "code": "6112",
+   "name": "邁達特",
+   "signal_date": "2026-11-20",
+   "entry_date": "2026-11-23",
+   "entry_price": 40.0,
+   "exit_date": "2026-12-18",
+   "exit_price": 46.35,
+   "net_pct": 15.19
   }
  ],
- "n_closed": 12,
- "win_rate_pct": 0.0,
- "avg_net_pct": -18.54,
+ "n_closed": 13,
+ "win_rate_pct": 7.7,
+ "avg_net_pct": -15.94,
  "watch": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "list": [],
   "mkt": {
-   "r20_pct": -0.28,
-   "close": 89.95,
-   "ma60": 101.4783,
+   "r20_pct": 6.57,
+   "close": 90.0,
+   "ma60": 101.1475,
    "and_ok": false,
    "ok": true,
    "why": null,
-   "data_asof": "2026-12-17"
+   "data_asof": "2026-12-18"
   },
   "base_n": null
  },
@@ -317,6 +314,11 @@
    "date": "2026-12-17",
    "pct": -17.275,
    "b0050": -0.384
+  },
+  {
+   "date": "2026-12-18",
+   "pct": -17.276,
+   "b0050": -0.329
   }
  ],
  "skipped": [
@@ -577,26 +579,13 @@
  "crash_and": {
   "name": "大盤急跌＋跌停開板紙上帳戶",
   "start": "2026-11-06",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "state": "ok",
-  "total_pct": -17.275,
-  "b0050_pct": -6.32,
-  "vs_0050_pp": -10.955,
+  "total_pct": -17.276,
+  "b0050_pct": -6.268,
+  "vs_0050_pp": -11.008,
   "cash_pct": 82.72,
-  "open": [
-   {
-    "code": "6112",
-    "name": "邁達特",
-    "signal_date": "2026-11-20",
-    "entry_date": "2026-11-23",
-    "entry_price": 40.0,
-    "weight_pct": 0.0,
-    "last_price": 47.0,
-    "net_pct_if_sold": 16.8,
-    "days_held": 19,
-    "days_left": 1
-   }
-  ],
+  "open": [],
   "closed": [
    {
     "code": "4720",
@@ -717,22 +706,32 @@
     "exit_date": "2026-12-16",
     "exit_price": 32.75,
     "net_pct": -28.6
+   },
+   {
+    "code": "6112",
+    "name": "邁達特",
+    "signal_date": "2026-11-20",
+    "entry_date": "2026-11-23",
+    "entry_price": 40.0,
+    "exit_date": "2026-12-18",
+    "exit_price": 46.35,
+    "net_pct": 15.19
    }
   ],
-  "n_closed": 12,
-  "win_rate_pct": 0.0,
-  "avg_net_pct": -18.54,
+  "n_closed": 13,
+  "win_rate_pct": 7.7,
+  "avg_net_pct": -15.94,
   "watch": {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "list": [],
    "mkt": {
-    "r20_pct": -0.28,
-    "close": 89.95,
-    "ma60": 101.4783,
+    "r20_pct": 6.57,
+    "close": 90.0,
+    "ma60": 101.1475,
     "and_ok": false,
     "ok": true,
     "why": null,
-    "data_asof": "2026-12-17"
+    "data_asof": "2026-12-18"
    },
    "base_n": 0
   },
@@ -888,6 +887,11 @@
     "date": "2026-12-17",
     "pct": -17.275,
     "b0050": -6.32
+   },
+   {
+    "date": "2026-12-18",
+    "pct": -17.276,
+    "b0050": -6.268
    }
   ],
   "skipped": [

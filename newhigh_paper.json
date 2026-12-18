@@ -2,11 +2,11 @@
  "name": "創新高＋營收（提早進場・平均分配）紙上帳戶",
  "acct_id": "C",
  "start": "2026-11-04",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "state": "ok",
- "total_pct": -3.771,
- "b0050_pct": -11.763,
- "vs_0050_pp": 7.992,
+ "total_pct": -1.085,
+ "b0050_pct": -11.714,
+ "vs_0050_pp": 10.629,
  "cash_pct": 0.17,
  "open": [
   {
@@ -15,9 +15,9 @@
    "batch": "2026-11營收",
    "entry_date": "2026-11-11",
    "entry_price": 296.0,
-   "weight_pct": 9.76,
-   "last_price": 340.0,
-   "net_pct_if_sold": 14.19
+   "weight_pct": 9.94,
+   "last_price": 346.5,
+   "net_pct_if_sold": 16.38
   },
   {
    "code": "2530",
@@ -25,9 +25,9 @@
    "batch": "2026-11營收",
    "entry_date": "2026-12-11",
    "entry_price": 18.55,
-   "weight_pct": 8.96,
-   "last_price": 17.3,
-   "net_pct_if_sold": -7.28
+   "weight_pct": 8.99,
+   "last_price": 17.35,
+   "net_pct_if_sold": -7.02
   },
   {
    "code": "2464",
@@ -35,9 +35,9 @@
    "batch": "2026-11營收",
    "entry_date": "2026-12-11",
    "entry_price": 170.0,
-   "weight_pct": 10.2,
-   "last_price": 180.5,
-   "net_pct_if_sold": 5.56
+   "weight_pct": 11.22,
+   "last_price": 198.5,
+   "net_pct_if_sold": 16.08
   },
   {
    "code": "1723",
@@ -45,9 +45,9 @@
    "batch": "2026-11營收",
    "entry_date": "2026-12-11",
    "entry_price": 69.7,
-   "weight_pct": 9.44,
-   "last_price": 68.5,
-   "net_pct_if_sold": -2.3
+   "weight_pct": 9.47,
+   "last_price": 68.7,
+   "net_pct_if_sold": -2.01
   },
   {
    "code": "2395",
@@ -55,9 +55,9 @@
    "batch": "2026-11營收",
    "entry_date": "2026-12-11",
    "entry_price": 656.0,
-   "weight_pct": 10.31,
-   "last_price": 706.0,
-   "net_pct_if_sold": 6.99
+   "weight_pct": 11.33,
+   "last_price": 776.0,
+   "net_pct_if_sold": 17.6
   },
   {
    "code": "2030",
@@ -65,9 +65,9 @@
    "batch": "2026-11營收",
    "entry_date": "2026-12-11",
    "entry_price": 25.1,
-   "weight_pct": 9.61,
-   "last_price": 25.1,
-   "net_pct_if_sold": -0.58
+   "weight_pct": 9.5,
+   "last_price": 24.8,
+   "net_pct_if_sold": -1.77
   },
   {
    "code": "4576",
@@ -75,9 +75,9 @@
    "batch": "2026-11營收",
    "entry_date": "2026-12-11",
    "entry_price": 252.0,
-   "weight_pct": 9.98,
-   "last_price": 262.0,
-   "net_pct_if_sold": 3.36
+   "weight_pct": 10.97,
+   "last_price": 288.0,
+   "net_pct_if_sold": 13.62
   },
   {
    "code": "2316",
@@ -85,9 +85,9 @@
    "batch": "2026-11營收",
    "entry_date": "2026-12-11",
    "entry_price": 127.5,
-   "weight_pct": 9.56,
-   "last_price": 127.0,
-   "net_pct_if_sold": -0.97
+   "weight_pct": 9.11,
+   "last_price": 121.0,
+   "net_pct_if_sold": -5.65
   },
   {
    "code": "3023",
@@ -95,9 +95,9 @@
    "batch": "2026-11營收",
    "entry_date": "2026-12-11",
    "entry_price": 294.0,
-   "weight_pct": 9.27,
-   "last_price": 284.5,
-   "net_pct_if_sold": -3.8
+   "weight_pct": 9.26,
+   "last_price": 284.0,
+   "net_pct_if_sold": -3.97
   },
   {
    "code": "2006",
@@ -105,9 +105,9 @@
    "batch": "2026-11營收",
    "entry_date": "2026-12-11",
    "entry_price": 89.0,
-   "weight_pct": 9.39,
-   "last_price": 87.0,
-   "net_pct_if_sold": -2.82
+   "weight_pct": 9.4,
+   "last_price": 87.1,
+   "net_pct_if_sold": -2.71
   }
  ],
  "closed": [
@@ -168,19 +168,24 @@
  "next_decision": "2027-01-11",
  "next_rev_month": "2026-12",
  "preview": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "rev_month": "2026-11",
-  "n_pool": 24,
+  "n_pool": 25,
   "picks": [
    {
-    "code": "6658",
-    "name": "聯策",
-    "yoy": 210.0
+    "code": "3661",
+    "name": "世芯-KY",
+    "yoy": 520.9
    },
    {
-    "code": "6614",
-    "name": "資拓宏宇",
-    "yoy": 189.8
+    "code": "8996",
+    "name": "高力",
+    "yoy": 158.9
+   },
+   {
+    "code": "3708",
+    "name": "上緯投控",
+    "yoy": 136.8
    },
    {
     "code": "3029",
@@ -193,9 +198,9 @@
     "yoy": 119.1
    },
    {
-    "code": "3443",
-    "name": "創意",
-    "yoy": 118.5
+    "code": "2464",
+    "name": "盟立",
+    "yoy": 109.9
    },
    {
     "code": "2345",
@@ -203,24 +208,19 @@
     "yoy": 106.6
    },
    {
-    "code": "3653",
-    "name": "健策",
-    "yoy": 103.9
-   },
-   {
     "code": "3036",
     "name": "文曄",
     "yoy": 101.4
    },
    {
-    "code": "6285",
-    "name": "啟碁",
-    "yoy": 98.2
-   },
-   {
     "code": "2395",
     "name": "研華",
     "yoy": 97.5
+   },
+   {
+    "code": "3702",
+    "name": "大聯大",
+    "yoy": 87.0
    }
   ]
  },
@@ -391,6 +391,11 @@
    "date": "2026-12-17",
    "C": -3.771,
    "b0050": -11.763
+  },
+  {
+   "date": "2026-12-18",
+   "C": -1.085,
+   "b0050": -11.714
   }
  ],
  "batches": [
