@@ -1,40 +1,40 @@
 {
- "built": "2026-12-18T17:16:37.045008+08:00",
+ "built": "2026-12-21T17:21:19.712883+08:00",
  "prediction": {
-  "date": "2026-12-18",
-  "made": "2026-12-18 17:16",
-  "close": 38437.38,
-  "score": 2,
+  "date": "2026-12-21",
+  "made": "2026-12-21 17:21",
+  "close": 39520.69,
+  "score": 4,
   "verdict": "偏多",
-  "conf": "中",
+  "conf": "高",
   "signals": [
    {
     "name": "台指期夜盤",
-    "val": "+0.72%（12/18 17:17）",
-    "s": 1,
+    "val": "+0.12%（12/21 17:22）",
+    "s": 0,
     "w": 2
    },
    {
     "name": "那斯達克期貨",
-    "val": "+0.38%（12/18 17:05）",
-    "s": 0,
+    "val": "+3.40%（12/21 17:10）",
+    "s": 1,
     "w": 1
    },
    {
     "name": "加權 vs 20 日線",
-    "val": "-1.4%",
-    "s": -1,
+    "val": "+1.1%",
+    "s": 1,
     "w": 1
    },
    {
     "name": "市場寬度",
-    "val": "44%",
-    "s": 0,
+    "val": "61%",
+    "s": 1,
     "w": 1
    },
    {
     "name": "外資當日",
-    "val": "+208 億",
+    "val": "+472 億",
     "s": 1,
     "w": 1
    }
@@ -42,52 +42,52 @@
  },
  "news": [
   {
-   "title": "晶片與AI需求爆發 馬來西亞11月出口激增75%再創新高",
-   "url": "https://news.cnyes.com/news/id/6697994",
+   "title": "川普再催Fed降息3個百分點 聲稱10年可為美國賺進20兆美元",
+   "url": "https://news.cnyes.com/news/id/6700061",
    "src": "鉅亨網",
-   "ts": "2026-12-18T14:10:09+08:00",
-   "cat": "經濟數據",
+   "ts": "2026-12-21T11:25:00+08:00",
+   "cat": "央行",
    "dir": 1,
-   "key": "75%",
-   "exp": {
-    "lab": "高於預期",
-    "actual": "75%",
-    "exp": null,
-    "prior": null,
-    "held": false,
-    "dissent": null,
-    "impact": "經濟數據優於預期 → 終端需求佳，有利出口與電子供應鏈；留意推升殖利率"
-   }
-  },
-  {
-   "title": "輝達飆近12% 創黃仁勳回鍋執行長以來最大單日漲幅",
-   "url": "https://news.cnyes.com/news/id/6697592",
-   "src": "鉅亨網",
-   "ts": "2026-12-18T07:30:04+08:00",
-   "cat": "產業",
-   "dir": 0,
-   "key": "12%",
+   "key": "3個百分點",
    "exp": {
     "lab": "預期不明",
-    "actual": "12%",
+    "actual": "3個百分點",
     "exp": null,
     "prior": null,
     "held": false,
     "dissent": null,
-    "impact": "對台股影響有限"
+    "impact": "降息 → 資金成本下降，利多科技股評價"
    }
   },
   {
-   "title": "大大寬頻每股53.17元掛牌上市 要成為 AI 應用的最後一哩路",
-   "url": "https://money.udn.com/money/story/5710/9948785",
+   "title": "台股大漲1,083點連四紅 台積電漲70元、光通訊股亮燈",
+   "url": "https://money.udn.com/money/story/5607/9953166",
    "src": "經濟日報",
-   "ts": "2026-12-18T15:51:31+08:00",
-   "cat": "財報",
-   "dir": 0,
-   "key": "53.17元",
+   "ts": "2026-12-21T14:09:36+08:00",
+   "cat": "產業",
+   "dir": 1,
+   "key": "1,083點",
    "exp": {
     "lab": "預期不明",
-    "actual": "53.17元",
+    "actual": "1,083點",
+    "exp": null,
+    "prior": null,
+    "held": false,
+    "dissent": null,
+    "impact": "對相關供應鏈偏多"
+   }
+  },
+  {
+   "title": "創泓科技獲利／11月淨利2,627萬元、年增134% 每股純益1.25元",
+   "url": "https://money.udn.com/money/story/11074/9953599",
+   "src": "經濟日報",
+   "ts": "2026-12-21T16:56:27+08:00",
+   "cat": "財報",
+   "dir": 1,
+   "key": "134%",
+   "exp": {
+    "lab": "預期不明",
+    "actual": "134%",
     "exp": null,
     "prior": null,
     "held": false,
@@ -96,39 +96,21 @@
    }
   },
   {
-   "title": "鑫永洋獲利／自結11月每股純益0.09元",
-   "url": "https://money.udn.com/money/story/11074/9948884",
-   "src": "經濟日報",
-   "ts": "2026-12-18T16:34:30+08:00",
+   "title": "旭然擬發行3000張現增股籌資訂價每股77元12/29除權",
+   "url": "https://news.cnyes.com/news/id/6700491",
+   "src": "鉅亨網",
+   "ts": "2026-12-21T16:33:25+08:00",
    "cat": "財報",
-   "dir": 0,
-   "key": "0.09元",
+   "dir": 1,
+   "key": "77元",
    "exp": {
     "lab": "預期不明",
-    "actual": "0.09元",
+    "actual": "77元",
     "exp": null,
     "prior": null,
     "held": false,
     "dissent": null,
     "impact": "未提到市場預期 → 只看年增／季增方向與隔日股價反應"
-   }
-  },
-  {
-   "title": "CBS News踢爆：台灣淪走私中心 至少12億美元晶片運往中國",
-   "url": "https://news.cnyes.com/news/id/6696415",
-   "src": "鉅亨網",
-   "ts": "2026-12-17T11:38:37+08:00",
-   "cat": "產業",
-   "dir": 0,
-   "key": "12億美元",
-   "exp": {
-    "lab": "預期不明",
-    "actual": "12億美元",
-    "exp": null,
-    "prior": null,
-    "held": false,
-    "dissent": null,
-    "impact": "對台股影響有限"
    }
   }
  ],
@@ -136,91 +118,87 @@
   {
    "key": "SPX",
    "name": "S&P 500",
-   "val": 7196.60009765625,
-   "chg": 3.1906719888291635,
-   "chg_abs": 222.52001953125,
-   "date": "2026-12-17",
+   "val": 7301.330078125,
+   "chg": 1.4552702532805384,
+   "chg_abs": 104.72998046875,
+   "date": "2026-12-18",
    "src": "Yahoo ^GSPC"
   },
   {
    "key": "NDX",
    "name": "Nasdaq",
-   "val": 24420.1796875,
-   "chg": 4.143888468345525,
-   "chg_abs": 971.6796875,
-   "date": "2026-12-17",
+   "val": 24888.1796875,
+   "chg": 1.916447814835509,
+   "chg_abs": 468.0,
+   "date": "2026-12-18",
    "src": "Yahoo ^IXIC"
   },
   {
    "key": "SOX",
    "name": "費半",
-   "val": 10180.0302734375,
-   "chg": 8.645748825823297,
-   "chg_abs": 810.1005859375,
-   "date": "2026-12-17",
+   "val": 10194.41015625,
+   "chg": 0.14125579616419692,
+   "chg_abs": 14.3798828125,
+   "date": "2026-12-18",
    "src": "Yahoo ^SOX"
   },
   {
    "key": "TSM",
    "name": "台積電 ADR",
-   "val": 357.07000732421875,
-   "chg": 7.099584241469281,
-   "chg_abs": 23.670013427734375,
-   "date": "2026-12-17",
+   "val": 355.05999755859375,
+   "chg": -0.5629175580126322,
+   "chg_abs": -2.010009765625,
+   "date": "2026-12-18",
    "src": "Yahoo TSM"
   },
   {
    "key": "TXN",
    "name": "台指期夜盤",
-   "val": 39008.0,
-   "chg": 0.72,
-   "chg_abs": 279.0,
-   "date": "12/18 17:17",
+   "val": 39939.0,
+   "chg": 0.12,
+   "chg_abs": 47.0,
+   "date": "12/21 17:22",
    "src": "期交所 MIS（盤後時段）"
   },
   {
    "key": "TWD",
    "name": "美元/台幣",
-   "val": 33.11800003051758,
-   "chg": 0.1542283414679435,
-   "chg_abs": 0.050998687744140625,
-   "date": "2026-12-18",
+   "val": 33.04399871826172,
+   "chg": -0.16586993317027066,
+   "chg_abs": -0.054901123046875,
+   "date": "2026-12-21",
    "src": "Yahoo TWD=X"
   },
   {
    "key": "US10Y",
    "name": "美 10 年債",
-   "val": 4.9710001945495605,
-   "chg": 1.5526090688290806,
-   "chg_abs": 0.07600021362304688,
-   "date": "2026-12-17",
+   "val": 4.979000091552734,
+   "chg": 0.16093133554782035,
+   "chg_abs": 0.007999897003173828,
+   "date": "2026-12-18",
    "src": "Yahoo ^TNX"
   },
   {
    "key": "VIX",
    "name": "VIX",
-   "val": 20.3799991607666,
-   "chg": -14.261679561263286,
-   "chg_abs": -3.3900012969970703,
-   "date": "2026-12-17",
+   "val": 17.389999389648438,
+   "chg": -14.671245801001763,
+   "chg_abs": -2.989999771118164,
+   "date": "2026-12-18",
    "src": "Yahoo ^VIX"
   }
  ],
  "regime": "空頭・高波動",
  "five": "空頭",
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "sentiment": {
-  "value": 42.4,
-  "zone": "中性",
-  "date": "2026-12-18",
+  "value": 35.5,
+  "zone": "偏空",
+  "date": "2026-12-21",
   "last5": [
    [
-    "2026-12-11",
-    25.8
-   ],
-   [
     "2026-12-14",
-    40.0
+    54.8
    ],
    [
     "2026-12-15",
@@ -228,100 +206,109 @@
    ],
    [
     "2026-12-16",
-    56.6
+    56.4
    ],
    [
     "2026-12-17",
-    70.4
+    70.1
    ],
    [
     "2026-12-18",
-    42.4
+    39.9
+   ],
+   [
+    "2026-12-21",
+    35.5
    ]
   ]
  },
- "fails": [],
+ "fails": [
+  "FRED T10Y2Y：single positional indexer is out-of-bounds",
+  "FRED DFF：single positional indexer is out-of-bounds",
+  "FRED BAMLH0A0HYM2：single positional indexer is out-of-bounds",
+  "注意股名單取得失敗：SSLError"
+ ],
  "lights": [
   {
    "name": "美國殖利率曲線 10年−2年",
-   "val": "+0.18 個百分點",
-   "lv": "yellow",
+   "val": "資料暫缺",
+   "lv": "None",
    "thr": "倒掛 <0 紅；0～0.25 黃；>0.25 綠",
-   "date": "2026-12-17",
+   "date": "None",
    "note": "",
-   "short": "+0.18"
+   "short": "資料暫缺"
   },
   {
    "name": "美國殖利率曲線 10年−3月",
-   "val": "+0.59 個百分點",
+   "val": "+0.56 個百分點",
    "lv": "green",
    "thr": "倒掛 <0 紅；0～0.25 黃；>0.25 綠",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "note": "",
-   "short": "+0.59"
+   "short": "+0.56"
   },
   {
-   "name": "聯邦資金利率方向（90 日變化）",
-   "val": "4.14%（+0.26）",
-   "lv": "yellow",
-   "thr": "升息 ≥ +0.25 黃（緊縮）；持平或降息 綠",
-   "date": "2026-12-16",
-   "note": "90 日前 3.88%；近 90 日升息，資金成本上升",
-   "short": "+0.26"
+   "name": "聯邦資金利率方向",
+   "val": "資料暫缺",
+   "lv": "None",
+   "thr": "升息 ≥ +0.25 黃",
+   "date": "None",
+   "note": "",
+   "short": "資料暫缺"
   },
   {
    "name": "VIX 恐慌指數",
-   "val": "20.4",
-   "lv": "yellow",
+   "val": "17.4",
+   "lv": "green",
    "thr": "<20 綠；20～30 黃；>30 紅",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "note": "Yahoo ^VIX",
-   "short": "20.4",
+   "short": "17.4",
    "expl": "VIX：美股恐慌指數，用標普 500 選擇權價格推算市場預期未來 30 天的波動。低於 20 代表市場平靜；20～30 要留意，波動變大；高於 30 代表恐慌，常伴隨大跌，但極端高點常也是短線低點附近。VIX 大漲時台股隔日通常也會受壓。",
-   "bar": "<div class=\"sbar\"><i style=\"left:0.0%;width:33.3%;background:#4BB462\"></i><i style=\"left:33.3%;width:33.3%;background:#F7DB88\"></i><i style=\"left:66.7%;width:33.3%;background:#D33439\"></i><b style=\"left:34.7%\"></b><em style=\"left:33.3%\">20</em><em style=\"left:66.7%\">30</em></div>"
+   "bar": "<div class=\"sbar\"><i style=\"left:0.0%;width:33.3%;background:#4BB462\"></i><i style=\"left:33.3%;width:33.3%;background:#F7DB88\"></i><i style=\"left:66.7%;width:33.3%;background:#D33439\"></i><b style=\"left:24.7%\"></b><em style=\"left:33.3%\">20</em><em style=\"left:66.7%\">30</em></div>"
   },
   {
    "name": "美國高收益債利差",
-   "val": "3.89 個百分點",
-   "lv": "green",
+   "val": "資料暫缺",
+   "lv": "None",
    "thr": "<4 綠；4～6 黃；>6 紅（信用壓力）",
-   "date": "2026-12-16",
+   "date": "None",
    "note": "FRED BAMLH0A0HYM2",
-   "short": "3.89"
+   "short": "資料暫缺"
   },
   {
    "name": "上市融資餘額（約 20 交易日變化）",
-   "val": "4,245 億（-12.4%）",
-   "lv": "yellow",
+   "val": "4,220 億（-3.0%）",
+   "lv": "green",
    "thr": ">+10% 紅（過熱）；+5～10% 或 <−10%（斷頭賣壓） 黃；其他 綠",
-   "date": "2026-12-17",
-   "note": "比較日 2026-11-19",
-   "short": "-12.4%"
+   "date": "2026-12-18",
+   "note": "比較日 2026-11-20",
+   "short": "-3.0%"
   },
   {
    "name": "市場寬度（站上 20MA 比例）",
-   "val": "44%",
-   "lv": "yellow",
+   "val": "61%",
+   "lv": "green",
    "thr": "≥50% 綠；30～50% 黃；<30% 紅",
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "note": "上市、20 日均成交 ≥ 5,000 萬、未還原收盤近似",
-   "short": "44%",
+   "short": "61%",
    "expl": "市場寬度：成交量夠大的股票中，站上自己 20 日均線的比例。寬度高於五成代表多數股票健康，適合做波段；低於四成就要小心，選股難度會變高，買錯的機率也比較大。",
-   "bar": "<div class=\"sbar\"><i style=\"left:0.0%;width:37.5%;background:#D33439\"></i><i style=\"left:37.5%;width:12.5%;background:#F7DB88\"></i><i style=\"left:50.0%;width:12.5%;background:#F7DB88\"></i><i style=\"left:62.5%;width:37.5%;background:#4BB462\"></i><b style=\"left:55.3%\"></b><em style=\"left:37.5%\">30</em><em style=\"left:50.0%\">40</em><em style=\"left:62.5%\">50</em></div>"
+   "bar": "<div class=\"sbar\"><i style=\"left:0.0%;width:37.5%;background:#D33439\"></i><i style=\"left:37.5%;width:12.5%;background:#F7DB88\"></i><i style=\"left:50.0%;width:12.5%;background:#F7DB88\"></i><i style=\"left:62.5%;width:37.5%;background:#4BB462\"></i><b style=\"left:76.2%\"></b><em style=\"left:37.5%\">30</em><em style=\"left:50.0%\">40</em><em style=\"left:62.5%\">50</em></div>"
   },
   {
    "name": "0050 對季線／半年線",
-   "val": "收盤 90.00｜60MA 101.48｜120MA 103.13",
+   "val": "收盤 93.15｜60MA 100.84｜120MA 102.92",
    "lv": "red",
    "thr": "兩條都在上 綠；只站上一條 黃；都跌破 紅",
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "note": "",
    "short": "季↓ 半年↓"
   }
  ],
  "avoid": {
   "regime": "空頭",
-  "regime_date": "2026-12-18",
+  "regime_date": "2026-12-21",
   "index_rebalance": true,
   "january": false,
   "bear_no_exdiv": true,
