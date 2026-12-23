@@ -1,8 +1,8 @@
 {
  "name": "伊藤小助手紙上帳戶",
  "start": "2026-11-02",
- "updated": "2026-12-22",
- "b0050_pct": -13.446,
+ "updated": "2026-12-23",
+ "b0050_pct": -16.699,
  "rules": {
   "entry": {
    "③⭐": "③⭐ 月營收＋毛利率（60 日漲幅前 5）：進場日收盤買，開盤跳空 ≥5% 改開盤買",
@@ -18,8 +18,8 @@
   "A": {
    "name": "A：0050 核心＋衛星",
    "desc": "0050 65%（11/02 收盤買進抱著）＋衛星每檔 5%（最多 5 檔、共 25%）＋現金 10%",
-   "total_pct": -11.599,
-   "vs_0050_pp": 1.847,
+   "total_pct": -15.269,
+   "vs_0050_pp": 1.43,
    "open": [
     {
      "acct": "A",
@@ -31,8 +31,8 @@
      "entry_rule": "收盤",
      "entry_price": 104.1,
      "weight_pct": 65.0,
-     "last_price": 90.45,
-     "net_pct_if_sold": -13.45
+     "last_price": 87.05,
+     "net_pct_if_sold": -16.7
     },
     {
      "acct": "A",
@@ -44,8 +44,8 @@
      "entry_rule": "收盤",
      "entry_price": 60.1,
      "weight_pct": 5.0,
-     "last_price": 59.6,
-     "net_pct_if_sold": -1.41
+     "last_price": 58.5,
+     "net_pct_if_sold": -3.23
     },
     {
      "acct": "A",
@@ -57,8 +57,8 @@
      "entry_rule": "收盤",
      "entry_price": 339.0,
      "weight_pct": 4.99,
-     "last_price": 335.5,
-     "net_pct_if_sold": -1.61
+     "last_price": 302.0,
+     "net_pct_if_sold": -11.43
     },
     {
      "acct": "A",
@@ -70,8 +70,8 @@
      "entry_rule": "收盤",
      "entry_price": 95.4,
      "weight_pct": 5.0,
-     "last_price": 101.0,
-     "net_pct_if_sold": 5.25
+     "last_price": 94.6,
+     "net_pct_if_sold": -1.42
     },
     {
      "acct": "A",
@@ -83,8 +83,8 @@
      "entry_rule": "收盤",
      "entry_price": 59.9,
      "weight_pct": 5.0,
-     "last_price": 53.0,
-     "net_pct_if_sold": -12.04
+     "last_price": 50.0,
+     "net_pct_if_sold": -17.02
     },
     {
      "acct": "A",
@@ -96,8 +96,8 @@
      "entry_rule": "收盤",
      "entry_price": 170.5,
      "weight_pct": 4.99,
-     "last_price": 199.5,
-     "net_pct_if_sold": 16.33
+     "last_price": 186.0,
+     "net_pct_if_sold": 8.45
     }
    ],
    "closed": [
@@ -180,8 +180,8 @@
   "B": {
    "name": "B：只做訊號",
    "desc": "不放 0050；每檔 10%（最多 10 檔），沒用到的現金閒置",
-   "total_pct": -11.417,
-   "vs_0050_pp": 2.029,
+   "total_pct": -14.058,
+   "vs_0050_pp": 2.641,
    "open": [
     {
      "acct": "B",
@@ -193,8 +193,8 @@
      "entry_rule": "收盤",
      "entry_price": 60.1,
      "weight_pct": 10.0,
-     "last_price": 59.6,
-     "net_pct_if_sold": -1.41
+     "last_price": 58.5,
+     "net_pct_if_sold": -3.23
     },
     {
      "acct": "B",
@@ -206,8 +206,8 @@
      "entry_rule": "收盤",
      "entry_price": 339.0,
      "weight_pct": 9.98,
-     "last_price": 335.5,
-     "net_pct_if_sold": -1.61
+     "last_price": 302.0,
+     "net_pct_if_sold": -11.43
     },
     {
      "acct": "B",
@@ -219,8 +219,8 @@
      "entry_rule": "收盤",
      "entry_price": 95.4,
      "weight_pct": 9.99,
-     "last_price": 101.0,
-     "net_pct_if_sold": 5.25
+     "last_price": 94.6,
+     "net_pct_if_sold": -1.42
     },
     {
      "acct": "B",
@@ -232,8 +232,8 @@
      "entry_rule": "收盤",
      "entry_price": 59.9,
      "weight_pct": 10.0,
-     "last_price": 53.0,
-     "net_pct_if_sold": -12.04
+     "last_price": 50.0,
+     "net_pct_if_sold": -17.02
     },
     {
      "acct": "B",
@@ -245,8 +245,8 @@
      "entry_rule": "收盤",
      "entry_price": 170.5,
      "weight_pct": 4.0,
-     "last_price": 199.5,
-     "net_pct_if_sold": 16.33
+     "last_price": 186.0,
+     "net_pct_if_sold": 8.45
     }
    ],
    "closed": [
@@ -400,9 +400,9 @@
    "name": "創新高＋營收（換股日進場・每檔 10%）",
    "desc": "FinLab「創新高＋營收」：每月營收公布後（10 日起第一個交易日收盤）選上市股中 20 日新高＋近 3 月營收創 12 個月新高＋YoY>10%＋RSI>50＋均量>300 張，YoY 前 10 檔；隔天開盤買、下個月換股日開盤換；每檔 10%、最多 10 檔、其餘現金；對照 0050 從 11/03 收盤起",
    "start": "2026-11-03",
-   "total_pct": -0.608,
-   "b0050_pct": -10.435,
-   "vs_0050_pp": 9.827,
+   "total_pct": -2.262,
+   "b0050_pct": -13.802,
+   "vs_0050_pp": 11.54,
    "open": [
     {
      "acct": "C",
@@ -416,9 +416,9 @@
      "weight_pct": 9.99,
      "rank": 2,
      "yoy_pct": 59.96,
-     "last_price": 345.5,
-     "net_pct_if_sold": 16.04,
-     "cur_weight_pct": 11.66
+     "last_price": 359.0,
+     "net_pct_if_sold": 20.58,
+     "cur_weight_pct": 12.32
     },
     {
      "acct": "C",
@@ -432,9 +432,9 @@
      "weight_pct": 9.43,
      "rank": 1,
      "yoy_pct": 21143.85,
-     "last_price": 17.65,
-     "net_pct_if_sold": -5.41,
-     "cur_weight_pct": 8.97
+     "last_price": 17.6,
+     "net_pct_if_sold": -5.68,
+     "cur_weight_pct": 9.1
     },
     {
      "acct": "C",
@@ -448,9 +448,9 @@
      "weight_pct": 9.41,
      "rank": 2,
      "yoy_pct": 109.94,
-     "last_price": 191.0,
-     "net_pct_if_sold": 11.7,
-     "cur_weight_pct": 10.58
+     "last_price": 176.0,
+     "net_pct_if_sold": 2.92,
+     "cur_weight_pct": 9.91
     },
     {
      "acct": "C",
@@ -464,9 +464,9 @@
      "weight_pct": 9.42,
      "rank": 3,
      "yoy_pct": 106.31,
-     "last_price": 69.3,
-     "net_pct_if_sold": -1.15,
-     "cur_weight_pct": 9.37
+     "last_price": 69.4,
+     "net_pct_if_sold": -1.01,
+     "cur_weight_pct": 9.54
     },
     {
      "acct": "C",
@@ -480,9 +480,9 @@
      "weight_pct": 9.39,
      "rank": 4,
      "yoy_pct": 97.54,
-     "last_price": 818.0,
-     "net_pct_if_sold": 23.97,
-     "cur_weight_pct": 11.72
+     "last_price": 813.0,
+     "net_pct_if_sold": 23.21,
+     "cur_weight_pct": 11.84
     },
     {
      "acct": "C",
@@ -496,9 +496,9 @@
      "weight_pct": 9.43,
      "rank": 5,
      "yoy_pct": 86.88,
-     "last_price": 25.15,
-     "net_pct_if_sold": -0.39,
-     "cur_weight_pct": 9.45
+     "last_price": 24.5,
+     "net_pct_if_sold": -2.96,
+     "cur_weight_pct": 9.36
     },
     {
      "acct": "C",
@@ -512,9 +512,9 @@
      "weight_pct": 9.41,
      "rank": 6,
      "yoy_pct": 84.02,
-     "last_price": 317.5,
-     "net_pct_if_sold": 25.26,
-     "cur_weight_pct": 11.86
+     "last_price": 286.0,
+     "net_pct_if_sold": 12.83,
+     "cur_weight_pct": 10.87
     },
     {
      "acct": "C",
@@ -528,9 +528,9 @@
      "weight_pct": 9.42,
      "rank": 8,
      "yoy_pct": 50.81,
-     "last_price": 146.0,
-     "net_pct_if_sold": 13.84,
-     "cur_weight_pct": 10.79
+     "last_price": 143.0,
+     "net_pct_if_sold": 11.5,
+     "cur_weight_pct": 10.75
     },
     {
      "acct": "C",
@@ -544,9 +544,9 @@
      "weight_pct": 9.42,
      "rank": 9,
      "yoy_pct": 35.34,
-     "last_price": 303.0,
-     "net_pct_if_sold": 2.46,
-     "cur_weight_pct": 9.71
+     "last_price": 315.0,
+     "net_pct_if_sold": 6.52,
+     "cur_weight_pct": 10.27
     },
     {
      "acct": "C",
@@ -560,9 +560,9 @@
      "weight_pct": 5.89,
      "rank": 10,
      "yoy_pct": 34.26,
-     "last_price": 88.7,
-     "net_pct_if_sold": -0.92,
-     "cur_weight_pct": 5.87
+     "last_price": 89.5,
+     "net_pct_if_sold": -0.03,
+     "cur_weight_pct": 6.03
     }
    ],
    "closed": [
@@ -958,6 +958,14 @@
    "b0050": -13.446,
    "C": -0.608,
    "b0050_C": -10.435
+  },
+  {
+   "date": "2026-12-23",
+   "A": -15.269,
+   "B": -14.058,
+   "b0050": -16.699,
+   "C": -2.262,
+   "b0050_C": -13.802
   }
  ],
  "skipped": [
