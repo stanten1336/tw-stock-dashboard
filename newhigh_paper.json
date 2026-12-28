@@ -2,11 +2,11 @@
  "name": "創新高＋營收（提早進場・平均分配）紙上帳戶",
  "acct_id": "C",
  "start": "2026-11-04",
- "updated": "2026-12-24",
+ "updated": "2026-12-28",
  "state": "ok",
- "total_pct": 3.229,
- "b0050_pct": -12.45,
- "vs_0050_pp": 15.679,
+ "total_pct": 2.848,
+ "b0050_pct": -12.842,
+ "vs_0050_pp": 15.69,
  "cash_pct": 0.17,
  "open": [
   {
@@ -15,9 +15,9 @@
    "batch": "2026-11營收",
    "entry_date": "2026-11-11",
    "entry_price": 296.0,
-   "weight_pct": 10.36,
-   "last_price": 361.0,
-   "net_pct_if_sold": 21.25
+   "weight_pct": 10.03,
+   "last_price": 349.5,
+   "net_pct_if_sold": 17.38
   },
   {
    "code": "2530",
@@ -25,9 +25,9 @@
    "batch": "2026-11營收",
    "entry_date": "2026-12-11",
    "entry_price": 18.55,
-   "weight_pct": 9.04,
-   "last_price": 17.45,
-   "net_pct_if_sold": -6.48
+   "weight_pct": 8.96,
+   "last_price": 17.3,
+   "net_pct_if_sold": -7.28
   },
   {
    "code": "2464",
@@ -35,9 +35,9 @@
    "batch": "2026-11營收",
    "entry_date": "2026-12-11",
    "entry_price": 170.0,
-   "weight_pct": 10.65,
-   "last_price": 188.5,
-   "net_pct_if_sold": 10.23
+   "weight_pct": 10.9,
+   "last_price": 193.0,
+   "net_pct_if_sold": 12.87
   },
   {
    "code": "1723",
@@ -55,9 +55,9 @@
    "batch": "2026-11營收",
    "entry_date": "2026-12-11",
    "entry_price": 656.0,
-   "weight_pct": 11.78,
-   "last_price": 807.0,
-   "net_pct_if_sold": 22.3
+   "weight_pct": 11.77,
+   "last_price": 806.0,
+   "net_pct_if_sold": 22.15
   },
   {
    "code": "2030",
@@ -65,9 +65,9 @@
    "batch": "2026-11營收",
    "entry_date": "2026-12-11",
    "entry_price": 25.1,
-   "weight_pct": 9.48,
-   "last_price": 24.75,
-   "net_pct_if_sold": -1.97
+   "weight_pct": 9.27,
+   "last_price": 24.2,
+   "net_pct_if_sold": -4.15
   },
   {
    "code": "4576",
@@ -75,9 +75,9 @@
    "batch": "2026-11營收",
    "entry_date": "2026-12-11",
    "entry_price": 252.0,
-   "weight_pct": 11.07,
-   "last_price": 290.5,
-   "net_pct_if_sold": 14.6
+   "weight_pct": 10.93,
+   "last_price": 287.0,
+   "net_pct_if_sold": 13.22
   },
   {
    "code": "2316",
@@ -85,9 +85,9 @@
    "batch": "2026-11營收",
    "entry_date": "2026-12-11",
    "entry_price": 127.5,
-   "weight_pct": 11.82,
-   "last_price": 157.0,
-   "net_pct_if_sold": 22.42
+   "weight_pct": 11.86,
+   "last_price": 157.5,
+   "net_pct_if_sold": 22.81
   },
   {
    "code": "3023",
@@ -95,9 +95,9 @@
    "batch": "2026-11營收",
    "entry_date": "2026-12-11",
    "entry_price": 294.0,
-   "weight_pct": 10.09,
-   "last_price": 309.5,
-   "net_pct_if_sold": 4.66
+   "weight_pct": 10.07,
+   "last_price": 309.0,
+   "net_pct_if_sold": 4.49
   },
   {
    "code": "2006",
@@ -105,9 +105,9 @@
    "batch": "2026-11營收",
    "entry_date": "2026-12-11",
    "entry_price": 89.0,
-   "weight_pct": 9.59,
-   "last_price": 88.9,
-   "net_pct_if_sold": -0.7
+   "weight_pct": 9.7,
+   "last_price": 89.9,
+   "net_pct_if_sold": 0.42
   }
  ],
  "closed": [
@@ -168,19 +168,29 @@
  "next_decision": "2027-01-11",
  "next_rev_month": "2026-12",
  "preview": {
-  "date": "2026-12-24",
+  "date": "2026-12-28",
   "rev_month": "2026-11",
-  "n_pool": 9,
+  "n_pool": 13,
   "picks": [
+   {
+    "code": "3311",
+    "name": "閎暉",
+    "yoy": 678.3
+   },
    {
     "code": "2540",
     "name": "愛山林",
     "yoy": 313.2
    },
    {
-    "code": "3706",
-    "name": "神達",
-    "yoy": 119.1
+    "code": "6869",
+    "name": "雲豹能源",
+    "yoy": 141.8
+   },
+   {
+    "code": "6446",
+    "name": "藥華藥",
+    "yoy": 102.0
    },
    {
     "code": "3036",
@@ -193,14 +203,14 @@
     "yoy": 87.0
    },
    {
-    "code": "2605",
-    "name": "新興",
-    "yoy": 78.0
+    "code": "4590",
+    "name": "富田-創",
+    "yoy": 80.8
    },
    {
-    "code": "6782",
-    "name": "視陽",
-    "yoy": 55.6
+    "code": "2023",
+    "name": "燁輝",
+    "yoy": 63.8
    },
    {
     "code": "2397",
@@ -208,14 +218,9 @@
     "yoy": 55.5
    },
    {
-    "code": "2316",
-    "name": "楠梓電",
-    "yoy": 50.8
-   },
-   {
-    "code": "1402",
-    "name": "遠東新",
-    "yoy": 13.7
+    "code": "2379",
+    "name": "瑞昱",
+    "yoy": 55.1
    }
   ]
  },
@@ -411,6 +416,11 @@
    "date": "2026-12-24",
    "C": 3.229,
    "b0050": -12.45
+  },
+  {
+   "date": "2026-12-28",
+   "C": 2.848,
+   "b0050": -12.842
   }
  ],
  "batches": [
