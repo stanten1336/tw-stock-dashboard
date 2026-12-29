@@ -1,75 +1,57 @@
 {
- "built": "2026-12-29T06:06:31.301478+08:00",
+ "built": "2026-12-29T17:21:47.220275+08:00",
  "prediction": {
-  "date": "2026-12-28",
-  "made": "2026-12-29 06:06",
-  "close": 37870.34,
-  "score": 1,
-  "verdict": "中性",
-  "conf": "低",
+  "date": "2026-12-29",
+  "made": "2026-12-29 17:21",
+  "close": 38774.44,
+  "score": 3,
+  "verdict": "偏多",
+  "conf": "中",
   "signals": [
    {
     "name": "台指期夜盤",
-    "val": "+1.70%（12/29 04:59）",
-    "s": 1,
+    "val": "-0.14%（12/29 17:22）",
+    "s": 0,
     "w": 2
    },
    {
     "name": "那斯達克期貨",
-    "val": "-0.26%（12/29 05:55）",
+    "val": "-0.07%（12/29 17:10）",
     "s": 0,
     "w": 1
    },
    {
     "name": "加權 vs 20 日線",
-    "val": "-2.5%",
-    "s": -1,
+    "val": "+0.1%",
+    "s": 1,
     "w": 1
    },
    {
     "name": "市場寬度",
-    "val": "38%",
-    "s": 0,
+    "val": "54%",
+    "s": 1,
     "w": 1
    },
    {
     "name": "外資當日",
-    "val": "+15 億",
-    "s": 0,
+    "val": "+224 億",
+    "s": 1,
     "w": 1
    }
   ]
  },
  "news": [
   {
-   "title": "央行：國銀Q3對美曝險金額逾77兆元 創新高",
-   "url": "https://news.cnyes.com/news/id/6706868",
-   "src": "鉅亨網",
-   "ts": "2026-12-28T19:36:31+08:00",
-   "cat": "央行",
-   "dir": 0,
-   "key": "77兆元",
-   "exp": {
-    "lab": "預期不明",
-    "actual": "77兆元",
-    "exp": null,
-    "prior": null,
-    "held": false,
-    "dissent": null,
-    "impact": "利率不變 → 重點看聲明用語與異議票，觀察美債殖利率反應"
-   }
-  },
-  {
-   "title": "AI投資前景不明 日本11月工業產值僅小幅成長0.2%",
-   "url": "https://news.cnyes.com/news/id/6706418",
-   "src": "鉅亨網",
-   "ts": "2026-12-28T15:40:02+08:00",
+   "title": "櫃買大漲4.11%站上300點 半導體、網通及電子零組件成交占逾七成",
+   "url": "https://money.udn.com/money/story/11074/9968740",
+   "src": "經濟日報",
+   "ts": "2026-12-29T15:17:32+08:00",
    "cat": "產業",
    "dir": 1,
-   "key": "0.2%",
+   "key": "4.11%",
    "exp": {
-    "lab": "低於預期",
-    "actual": "0.2%",
+    "lab": "預期不明",
+    "actual": "4.11%",
     "exp": null,
     "prior": null,
     "held": false,
@@ -78,16 +60,34 @@
    }
   },
   {
-   "title": "新漢11月每股賺0.44元",
-   "url": "https://money.udn.com/money/story/11074/9967047",
-   "src": "經濟日報",
-   "ts": "2026-12-29T00:34:08+08:00",
-   "cat": "財報",
+   "title": "黃仁勳無償捐贈93.3萬股輝達股票 2026全年累計捐贈金額逾3億美元",
+   "url": "https://news.cnyes.com/news/id/6707676",
+   "src": "鉅亨網",
+   "ts": "2026-12-29T13:50:09+08:00",
+   "cat": "產業",
    "dir": 0,
-   "key": "0.44元",
+   "key": "3億美元",
    "exp": {
     "lab": "預期不明",
-    "actual": "0.44元",
+    "actual": "3億美元",
+    "exp": null,
+    "prior": null,
+    "held": false,
+    "dissent": null,
+    "impact": "對台股影響有限"
+   }
+  },
+  {
+   "title": "立端獲利／近一季股價大漲逾八成 自結11月 EPS 達0.68元",
+   "url": "https://money.udn.com/money/story/11074/9968824",
+   "src": "經濟日報",
+   "ts": "2026-12-29T15:50:21+08:00",
+   "cat": "財報",
+   "dir": 1,
+   "key": "0.68元",
+   "exp": {
+    "lab": "預期不明",
+    "actual": "0.68元",
     "exp": null,
     "prior": null,
     "held": false,
@@ -96,16 +96,16 @@
    }
   },
   {
-   "title": "低軌衛星傳輸概念股廌家科技暫訂以每股135元上櫃掛牌",
-   "url": "https://news.cnyes.com/news/id/6706679",
-   "src": "鉅亨網",
-   "ts": "2026-12-28T17:43:14+08:00",
+   "title": "東典光電獲利／11月自結稅後純益500萬元 由虧轉盈 EPS 0.16元",
+   "url": "https://money.udn.com/money/story/11074/9968968",
+   "src": "經濟日報",
+   "ts": "2026-12-29T16:46:53+08:00",
    "cat": "財報",
-   "dir": 0,
-   "key": "135元",
+   "dir": 1,
+   "key": "EPS 0.16元",
    "exp": {
     "lab": "預期不明",
-    "actual": "135元",
+    "actual": "EPS 0.16元",
     "exp": null,
     "prior": null,
     "held": false,
@@ -136,9 +136,9 @@
   {
    "key": "SOX",
    "name": "費半",
-   "val": 9825.07421875,
-   "chg": 0.8398041592897698,
-   "chg_abs": 81.82421875,
+   "val": 9825.0703125,
+   "chg": 0.8397640674312923,
+   "chg_abs": 81.8203125,
    "date": "2026-12-28",
    "src": "Yahoo ^SOX"
   },
@@ -154,27 +154,27 @@
   {
    "key": "TXN",
    "name": "台指期夜盤",
-   "val": 38627.0,
-   "chg": 1.7,
-   "chg_abs": 644.0,
-   "date": "12/29 04:59",
+   "val": 39023.0,
+   "chg": -0.14,
+   "chg_abs": -56.0,
+   "date": "12/29 17:22",
    "src": "期交所 MIS（盤後時段）"
   },
   {
    "key": "TWD",
    "name": "美元/台幣",
-   "val": 33.05699920654297,
-   "chg": 0.009982885986548062,
-   "chg_abs": 0.003299713134765625,
-   "date": "2026-12-28",
+   "val": 33.013999938964844,
+   "chg": 0.0879167138901904,
+   "chg_abs": 0.02899932861328125,
+   "date": "2026-12-29",
    "src": "Yahoo TWD=X"
   },
   {
    "key": "US10Y",
    "name": "美 10 年債",
-   "val": 5.0360002517700195,
-   "chg": 0.15911642869064213,
-   "chg_abs": 0.008000373840332031,
+   "val": 5.035999774932861,
+   "chg": 0.1591069450556093,
+   "chg_abs": 0.007999897003173828,
    "date": "2026-12-28",
    "src": "Yahoo ^TNX"
   },
@@ -190,19 +190,15 @@
  ],
  "regime": "空頭・高波動",
  "five": "空頭",
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "sentiment": {
-  "value": 53.7,
-  "zone": "中性",
-  "date": "2026-12-28",
+  "value": 73.4,
+  "zone": "偏多",
+  "date": "2026-12-29",
   "last5": [
    [
-    "2026-12-18",
-    40.2
-   ],
-   [
     "2026-12-21",
-    37.1
+    37.0
    ],
    [
     "2026-12-22",
@@ -210,24 +206,24 @@
    ],
    [
     "2026-12-23",
-    34.5
+    34.4
    ],
    [
     "2026-12-24",
-    47.4
+    47.3
    ],
    [
     "2026-12-28",
-    53.7
+    59.8
+   ],
+   [
+    "2026-12-29",
+    73.4
    ]
   ]
  },
  "fails": [
-  "營收動能精選：SSLError HTTPSConnectionPool(host='www.twse.com.tw', port=443): Max r",
-  "系統建議股：行情／籌碼 SSLError HTTPSConnectionPool(host='www.twse.com.tw', port=443): Max retries exceeded with url: /rwd/zh/exRight/TWT49U?startDate=20261201&endDate=20261231&response=json (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')))",
-  "系統建議股（盈虧比波段）：RuntimeError 行情資料暫缺",
-  "系統建議股（族群動能）：RuntimeError 行情資料暫缺",
-  "蒙格雷達：除權息 TWT49U（SSLError，跌幅未還原）"
+  "事件交易提醒（法說會）：RuntimeError"
  ],
  "lights": [
   {
@@ -288,28 +284,28 @@
   },
   {
    "name": "市場寬度（站上 20MA 比例）",
-   "val": "38%",
-   "lv": "yellow",
+   "val": "54%",
+   "lv": "green",
    "thr": "≥50% 綠；30～50% 黃；<30% 紅",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "note": "上市、20 日均成交 ≥ 5,000 萬、未還原收盤近似",
-   "short": "38%",
+   "short": "54%",
    "expl": "市場寬度：成交量夠大的股票中，站上自己 20 日均線的比例。寬度高於五成代表多數股票健康，適合做波段；低於四成就要小心，選股難度會變高，買錯的機率也比較大。",
-   "bar": "<div class=\"sbar\"><i style=\"left:0.0%;width:37.5%;background:#D33439\"></i><i style=\"left:37.5%;width:12.5%;background:#F7DB88\"></i><i style=\"left:50.0%;width:12.5%;background:#F7DB88\"></i><i style=\"left:62.5%;width:37.5%;background:#4BB462\"></i><b style=\"left:47.4%\"></b><em style=\"left:37.5%\">30</em><em style=\"left:50.0%\">40</em><em style=\"left:62.5%\">50</em></div>"
+   "bar": "<div class=\"sbar\"><i style=\"left:0.0%;width:37.5%;background:#D33439\"></i><i style=\"left:37.5%;width:12.5%;background:#F7DB88\"></i><i style=\"left:50.0%;width:12.5%;background:#F7DB88\"></i><i style=\"left:62.5%;width:37.5%;background:#4BB462\"></i><b style=\"left:68.1%\"></b><em style=\"left:37.5%\">30</em><em style=\"left:50.0%\">40</em><em style=\"left:62.5%\">50</em></div>"
   },
   {
    "name": "0050 對季線／半年線",
-   "val": "收盤 88.85｜60MA 99.30｜120MA 102.31",
+   "val": "收盤 90.80｜60MA 98.95｜120MA 102.17",
    "lv": "red",
    "thr": "兩條都在上 綠；只站上一條 黃；都跌破 紅",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "note": "",
    "short": "季↓ 半年↓"
   }
  ],
  "avoid": {
   "regime": "空頭",
-  "regime_date": "2026-12-28",
+  "regime_date": "2026-12-29",
   "index_rebalance": false,
   "january": false,
   "bear_no_exdiv": true,
