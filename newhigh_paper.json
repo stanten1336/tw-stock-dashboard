@@ -2,11 +2,11 @@
  "name": "創新高＋營收（提早進場・平均分配）紙上帳戶",
  "acct_id": "C",
  "start": "2026-11-04",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "state": "ok",
- "total_pct": 4.261,
- "b0050_pct": -10.929,
- "vs_0050_pp": 15.19,
+ "total_pct": 2.795,
+ "b0050_pct": -10.243,
+ "vs_0050_pp": 13.038,
  "cash_pct": 0.17,
  "open": [
   {
@@ -15,9 +15,9 @@
    "batch": "2026-11營收",
    "entry_date": "2026-11-11",
    "entry_price": 296.0,
-   "weight_pct": 9.94,
-   "last_price": 346.5,
-   "net_pct_if_sold": 16.38
+   "weight_pct": 9.99,
+   "last_price": 348.0,
+   "net_pct_if_sold": 16.88
   },
   {
    "code": "2530",
@@ -25,9 +25,9 @@
    "batch": "2026-11營收",
    "entry_date": "2026-12-11",
    "entry_price": 18.55,
-   "weight_pct": 8.83,
-   "last_price": 17.05,
-   "net_pct_if_sold": -8.62
+   "weight_pct": 8.86,
+   "last_price": 17.1,
+   "net_pct_if_sold": -8.36
   },
   {
    "code": "2464",
@@ -35,9 +35,9 @@
    "batch": "2026-11營收",
    "entry_date": "2026-12-11",
    "entry_price": 170.0,
-   "weight_pct": 11.36,
-   "last_price": 201.0,
-   "net_pct_if_sold": 17.54
+   "weight_pct": 11.5,
+   "last_price": 203.5,
+   "net_pct_if_sold": 19.01
   },
   {
    "code": "1723",
@@ -45,9 +45,9 @@
    "batch": "2026-11營收",
    "entry_date": "2026-12-11",
    "entry_price": 69.7,
-   "weight_pct": 9.55,
-   "last_price": 69.3,
-   "net_pct_if_sold": -1.15
+   "weight_pct": 9.56,
+   "last_price": 69.4,
+   "net_pct_if_sold": -1.01
   },
   {
    "code": "2395",
@@ -55,9 +55,9 @@
    "batch": "2026-11營收",
    "entry_date": "2026-12-11",
    "entry_price": 656.0,
-   "weight_pct": 12.23,
-   "last_price": 838.0,
-   "net_pct_if_sold": 27.0
+   "weight_pct": 11.75,
+   "last_price": 805.0,
+   "net_pct_if_sold": 22.0
   },
   {
    "code": "2030",
@@ -65,9 +65,9 @@
    "batch": "2026-11營收",
    "entry_date": "2026-12-11",
    "entry_price": 25.1,
-   "weight_pct": 9.4,
-   "last_price": 24.55,
-   "net_pct_if_sold": -2.76
+   "weight_pct": 9.5,
+   "last_price": 24.8,
+   "net_pct_if_sold": -1.77
   },
   {
    "code": "4576",
@@ -75,9 +75,9 @@
    "batch": "2026-11營收",
    "entry_date": "2026-12-11",
    "entry_price": 252.0,
-   "weight_pct": 11.49,
-   "last_price": 301.5,
-   "net_pct_if_sold": 18.94
+   "weight_pct": 11.54,
+   "last_price": 303.0,
+   "net_pct_if_sold": 19.54
   },
   {
    "code": "2316",
@@ -85,9 +85,9 @@
    "batch": "2026-11營收",
    "entry_date": "2026-12-11",
    "entry_price": 127.5,
-   "weight_pct": 11.6,
-   "last_price": 154.0,
-   "net_pct_if_sold": 20.08
+   "weight_pct": 10.73,
+   "last_price": 142.5,
+   "net_pct_if_sold": 11.11
   },
   {
    "code": "3023",
@@ -95,9 +95,9 @@
    "batch": "2026-11營收",
    "entry_date": "2026-12-11",
    "entry_price": 294.0,
-   "weight_pct": 10.55,
-   "last_price": 323.5,
-   "net_pct_if_sold": 9.39
+   "weight_pct": 9.8,
+   "last_price": 300.5,
+   "net_pct_if_sold": 1.61
   },
   {
    "code": "2006",
@@ -105,9 +105,9 @@
    "batch": "2026-11營收",
    "entry_date": "2026-12-11",
    "entry_price": 89.0,
-   "weight_pct": 9.6,
-   "last_price": 89.0,
-   "net_pct_if_sold": -0.58
+   "weight_pct": 9.85,
+   "last_price": 91.3,
+   "net_pct_if_sold": 1.99
   }
  ],
  "closed": [
@@ -168,9 +168,9 @@
  "next_decision": "2027-01-11",
  "next_rev_month": "2026-12",
  "preview": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "rev_month": "2026-11",
-  "n_pool": 21,
+  "n_pool": 25,
   "picks": [
    {
     "code": "3311",
@@ -183,9 +183,24 @@
     "yoy": 313.2
    },
    {
-    "code": "6869",
-    "name": "雲豹能源",
-    "yoy": 141.8
+    "code": "6614",
+    "name": "資拓宏宇",
+    "yoy": 189.8
+   },
+   {
+    "code": "6706",
+    "name": "惠特",
+    "yoy": 156.8
+   },
+   {
+    "code": "3029",
+    "name": "零壹",
+    "yoy": 120.0
+   },
+   {
+    "code": "2615",
+    "name": "萬海",
+    "yoy": 113.1
    },
    {
     "code": "2464",
@@ -198,29 +213,14 @@
     "yoy": 103.9
    },
    {
-    "code": "6446",
-    "name": "藥華藥",
-    "yoy": 102.0
-   },
-   {
     "code": "6743",
     "name": "安普新",
     "yoy": 97.0
    },
    {
-    "code": "4590",
-    "name": "富田-創",
-    "yoy": 80.8
-   },
-   {
-    "code": "2023",
-    "name": "燁輝",
-    "yoy": 63.8
-   },
-   {
-    "code": "2397",
-    "name": "友通",
-    "yoy": 55.5
+    "code": "2603",
+    "name": "長榮",
+    "yoy": 83.6
    }
   ]
  },
@@ -426,6 +426,11 @@
    "date": "2026-12-29",
    "C": 4.261,
    "b0050": -10.929
+  },
+  {
+   "date": "2026-12-30",
+   "C": 2.795,
+   "b0050": -10.243
   }
  ],
  "batches": [
