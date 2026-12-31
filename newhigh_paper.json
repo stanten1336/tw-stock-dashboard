@@ -2,11 +2,11 @@
  "name": "創新高＋營收（提早進場・平均分配）紙上帳戶",
  "acct_id": "C",
  "start": "2026-11-04",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "state": "ok",
- "total_pct": 2.795,
- "b0050_pct": -10.243,
- "vs_0050_pp": 13.038,
+ "total_pct": 3.884,
+ "b0050_pct": -10.831,
+ "vs_0050_pp": 14.715,
  "cash_pct": 0.17,
  "open": [
   {
@@ -15,9 +15,9 @@
    "batch": "2026-11營收",
    "entry_date": "2026-11-11",
    "entry_price": 296.0,
-   "weight_pct": 9.99,
-   "last_price": 348.0,
-   "net_pct_if_sold": 16.88
+   "weight_pct": 9.92,
+   "last_price": 345.5,
+   "net_pct_if_sold": 16.04
   },
   {
    "code": "2530",
@@ -25,9 +25,9 @@
    "batch": "2026-11營收",
    "entry_date": "2026-12-11",
    "entry_price": 18.55,
-   "weight_pct": 8.86,
-   "last_price": 17.1,
-   "net_pct_if_sold": -8.36
+   "weight_pct": 8.83,
+   "last_price": 17.05,
+   "net_pct_if_sold": -8.62
   },
   {
    "code": "2464",
@@ -35,9 +35,9 @@
    "batch": "2026-11營收",
    "entry_date": "2026-12-11",
    "entry_price": 170.0,
-   "weight_pct": 11.5,
-   "last_price": 203.5,
-   "net_pct_if_sold": 19.01
+   "weight_pct": 11.72,
+   "last_price": 207.5,
+   "net_pct_if_sold": 21.35
   },
   {
    "code": "1723",
@@ -45,9 +45,9 @@
    "batch": "2026-11營收",
    "entry_date": "2026-12-11",
    "entry_price": 69.7,
-   "weight_pct": 9.56,
-   "last_price": 69.4,
-   "net_pct_if_sold": -1.01
+   "weight_pct": 9.85,
+   "last_price": 71.5,
+   "net_pct_if_sold": 1.98
   },
   {
    "code": "2395",
@@ -55,9 +55,9 @@
    "batch": "2026-11營收",
    "entry_date": "2026-12-11",
    "entry_price": 656.0,
-   "weight_pct": 11.75,
-   "last_price": 805.0,
-   "net_pct_if_sold": 22.0
+   "weight_pct": 11.69,
+   "last_price": 801.0,
+   "net_pct_if_sold": 21.39
   },
   {
    "code": "2030",
@@ -65,9 +65,9 @@
    "batch": "2026-11營收",
    "entry_date": "2026-12-11",
    "entry_price": 25.1,
-   "weight_pct": 9.5,
-   "last_price": 24.8,
-   "net_pct_if_sold": -1.77
+   "weight_pct": 9.3,
+   "last_price": 24.3,
+   "net_pct_if_sold": -3.75
   },
   {
    "code": "4576",
@@ -75,9 +75,9 @@
    "batch": "2026-11營收",
    "entry_date": "2026-12-11",
    "entry_price": 252.0,
-   "weight_pct": 11.54,
-   "last_price": 303.0,
-   "net_pct_if_sold": 19.54
+   "weight_pct": 12.1,
+   "last_price": 317.5,
+   "net_pct_if_sold": 25.26
   },
   {
    "code": "2316",
@@ -85,9 +85,9 @@
    "batch": "2026-11營收",
    "entry_date": "2026-12-11",
    "entry_price": 127.5,
-   "weight_pct": 10.73,
-   "last_price": 142.5,
-   "net_pct_if_sold": 11.11
+   "weight_pct": 10.92,
+   "last_price": 145.0,
+   "net_pct_if_sold": 13.06
   },
   {
    "code": "3023",
@@ -95,9 +95,9 @@
    "batch": "2026-11營收",
    "entry_date": "2026-12-11",
    "entry_price": 294.0,
-   "weight_pct": 9.8,
-   "last_price": 300.5,
-   "net_pct_if_sold": 1.61
+   "weight_pct": 10.02,
+   "last_price": 307.5,
+   "net_pct_if_sold": 3.98
   },
   {
    "code": "2006",
@@ -105,9 +105,9 @@
    "batch": "2026-11營收",
    "entry_date": "2026-12-11",
    "entry_price": 89.0,
-   "weight_pct": 9.85,
-   "last_price": 91.3,
-   "net_pct_if_sold": 1.99
+   "weight_pct": 9.81,
+   "last_price": 90.9,
+   "net_pct_if_sold": 1.54
   }
  ],
  "closed": [
@@ -168,9 +168,9 @@
  "next_decision": "2027-01-11",
  "next_rev_month": "2026-12",
  "preview": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "rev_month": "2026-11",
-  "n_pool": 25,
+  "n_pool": 30,
   "picks": [
    {
     "code": "3311",
@@ -188,19 +188,9 @@
     "yoy": 189.8
    },
    {
-    "code": "6706",
-    "name": "惠特",
-    "yoy": 156.8
-   },
-   {
     "code": "3029",
     "name": "零壹",
     "yoy": 120.0
-   },
-   {
-    "code": "2615",
-    "name": "萬海",
-    "yoy": 113.1
    },
    {
     "code": "2464",
@@ -208,14 +198,24 @@
     "yoy": 109.9
    },
    {
-    "code": "3653",
-    "name": "健策",
-    "yoy": 103.9
+    "code": "2345",
+    "name": "智邦",
+    "yoy": 106.6
+   },
+   {
+    "code": "6285",
+    "name": "啟碁",
+    "yoy": 98.2
    },
    {
     "code": "6743",
     "name": "安普新",
     "yoy": 97.0
+   },
+   {
+    "code": "4576",
+    "name": "大銀微系統",
+    "yoy": 84.0
    },
    {
     "code": "2603",
@@ -431,6 +431,11 @@
    "date": "2026-12-30",
    "C": 2.795,
    "b0050": -10.243
+  },
+  {
+   "date": "2026-12-31",
+   "C": 3.884,
+   "b0050": -10.831
   }
  ],
  "batches": [

@@ -1,34 +1,34 @@
 {
- "built": "2026-12-31T06:10:35.290190+08:00",
+ "built": "2026-12-31T17:18:17.605148+08:00",
  "prediction": {
-  "date": "2026-12-30",
-  "made": "2026-12-31 06:10",
-  "close": 39075.91,
+  "date": "2026-12-31",
+  "made": "2026-12-31 17:18",
+  "close": 38835.27,
   "score": -1,
   "verdict": "中性",
   "conf": "低",
   "signals": [
    {
     "name": "台指期夜盤",
-    "val": "-1.84%（12/31 04:59）",
+    "val": "-0.41%（12/31 17:19）",
     "s": -1,
     "w": 2
    },
    {
     "name": "加權 vs 20 日線",
-    "val": "+1.2%",
+    "val": "+0.9%",
     "s": 1,
     "w": 1
    },
    {
     "name": "市場寬度",
-    "val": "57%",
+    "val": "58%",
     "s": 1,
     "w": 1
    },
    {
     "name": "外資當日",
-    "val": "-164 億",
+    "val": "-215 億",
     "s": -1,
     "w": 1
    }
@@ -36,21 +36,93 @@
  },
  "news": [
   {
-   "title": "機構：行動DRAM價格喊漲21% NAND走勢疲軟 記憶體市場兩極化",
-   "url": "https://news.cnyes.com/news/id/6709274",
+   "title": "〈2026封關〉台積電獲利創高 股價先攻後守年漲38.7% 市值增約15.6兆元",
+   "url": "https://news.cnyes.com/news/id/6710382",
    "src": "鉅亨網",
-   "ts": "2026-12-30T18:20:05+08:00",
-   "cat": "產業",
-   "dir": 0,
-   "key": "21%",
+   "ts": "2026-12-31T16:30:03+08:00",
+   "cat": "財報",
+   "dir": 1,
+   "key": "38.7%",
    "exp": {
     "lab": "預期不明",
-    "actual": "21%",
+    "actual": "38.7%",
+    "exp": null,
+    "prior": null,
+    "held": false,
+    "dissent": null,
+    "impact": "未提到市場預期 → 只看年增／季增方向與隔日股價反應"
+   }
+  },
+  {
+   "title": "台股封關 台積電2026年市值增逾15兆元、一張價值年增60萬元",
+   "url": "https://money.udn.com/money/story/5607/9973211",
+   "src": "經濟日報",
+   "ts": "2026-12-31T14:33:38+08:00",
+   "cat": "產業",
+   "dir": 1,
+   "key": "15兆元",
+   "exp": {
+    "lab": "預期不明",
+    "actual": "15兆元",
+    "exp": null,
+    "prior": null,
+    "held": false,
+    "dissent": null,
+    "impact": "對相關供應鏈偏多"
+   }
+  },
+  {
+   "title": "台股封關收跌240點、全年大漲9,871點 台積電年漲近四成",
+   "url": "https://money.udn.com/money/story/5607/9973060",
+   "src": "經濟日報",
+   "ts": "2026-12-31T13:57:43+08:00",
+   "cat": "產業",
+   "dir": 0,
+   "key": "240點",
+   "exp": {
+    "lab": "預期不明",
+    "actual": "240點",
     "exp": null,
     "prior": null,
     "held": false,
     "dissent": null,
     "impact": "對台股影響有限"
+   }
+  },
+  {
+   "title": "川普拍板精煉銅關稅 明年15%後年30% 紐約銅價一度飆18%",
+   "url": "https://money.udn.com/money/story/5599/9973069",
+   "src": "經濟日報",
+   "ts": "2026-12-31T13:56:33+08:00",
+   "cat": "政策",
+   "dir": -1,
+   "key": "15%",
+   "exp": {
+    "lab": "預期不明",
+    "actual": "15%",
+    "exp": null,
+    "prior": null,
+    "held": false,
+    "dissent": null,
+    "impact": "對相關供應鏈偏空"
+   }
+  },
+  {
+   "title": "SemiAnalysis：DRAM價格即使腰斬 毛利率仍破 80% 記憶體超級周期料至2027年",
+   "url": "https://news.cnyes.com/news/id/6710223",
+   "src": "鉅亨網",
+   "ts": "2026-12-31T16:40:03+08:00",
+   "cat": "財報",
+   "dir": 0,
+   "key": "80%",
+   "exp": {
+    "lab": "預期不明",
+    "actual": "80%",
+    "exp": null,
+    "prior": null,
+    "held": false,
+    "dissent": null,
+    "impact": "未提到市場預期 → 只看年增／季增方向與隔日股價反應"
    }
   }
  ],
@@ -67,18 +139,18 @@
   {
    "key": "NDX",
    "name": "Nasdaq",
-   "val": 24729.818359375,
-   "chg": -0.8281560201641613,
-   "chg_abs": -206.51171875,
+   "val": 24729.8203125,
+   "chg": -0.8281481877165153,
+   "chg_abs": -206.509765625,
    "date": "2026-12-30",
    "src": "Yahoo ^IXIC"
   },
   {
    "key": "SOX",
    "name": "費半",
-   "val": 9491.3505859375,
-   "chg": -1.4888655878475987,
-   "chg_abs": -143.44921875,
+   "val": 9491.349609375,
+   "chg": -1.488875723631633,
+   "chg_abs": -143.4501953125,
    "date": "2026-12-30",
    "src": "Yahoo ^SOX"
   },
@@ -94,19 +166,19 @@
   {
    "key": "TXN",
    "name": "台指期夜盤",
-   "val": 38470.0,
-   "chg": -1.84,
-   "chg_abs": -720.0,
-   "date": "12/31 04:59",
+   "val": 38717.0,
+   "chg": -0.41,
+   "chg_abs": -158.0,
+   "date": "12/31 17:19",
    "src": "期交所 MIS（盤後時段）"
   },
   {
    "key": "TWD",
    "name": "美元/台幣",
-   "val": 33.04399871826172,
-   "chg": -0.05051540015857947,
-   "chg_abs": -0.01670074462890625,
-   "date": "2026-12-30",
+   "val": 33.108001708984375,
+   "chg": 0.3090383220694992,
+   "chg_abs": 0.10200119018554688,
+   "date": "2026-12-31",
    "src": "Yahoo TWD=X"
   },
   {
@@ -130,23 +202,19 @@
  ],
  "regime": "空頭・高波動",
  "five": "空頭",
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "sentiment": {
-  "value": 62.1,
-  "zone": "偏多",
-  "date": "2026-12-30",
+  "value": 47.3,
+  "zone": "中性",
+  "date": "2026-12-31",
   "last5": [
    [
-    "2026-12-22",
-    25.8
-   ],
-   [
     "2026-12-23",
-    34.3
+    34.4
    ],
    [
     "2026-12-24",
-    47.1
+    47.3
    ],
    [
     "2026-12-28",
@@ -159,12 +227,17 @@
    [
     "2026-12-30",
     62.1
+   ],
+   [
+    "2026-12-31",
+    47.3
    ]
   ]
  },
  "fails": [
   "那斯達克期貨（Yahoo NQ=F）：IndexError",
-  "處置股名單取得失敗：JSONDecodeError"
+  "處置股名單取得失敗：SSLError",
+  "事件交易提醒（法說會）：RuntimeError"
  ],
  "lights": [
   {
@@ -225,28 +298,28 @@
   },
   {
    "name": "市場寬度（站上 20MA 比例）",
-   "val": "57%",
+   "val": "58%",
    "lv": "green",
    "thr": "≥50% 綠；30～50% 黃；<30% 紅",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "note": "上市、20 日均成交 ≥ 5,000 萬、未還原收盤近似",
-   "short": "57%",
+   "short": "58%",
    "expl": "市場寬度：成交量夠大的股票中，站上自己 20 日均線的比例。寬度高於五成代表多數股票健康，適合做波段；低於四成就要小心，選股難度會變高，買錯的機率也比較大。",
-   "bar": "<div class=\"sbar\"><i style=\"left:0.0%;width:37.5%;background:#D33439\"></i><i style=\"left:37.5%;width:12.5%;background:#F7DB88\"></i><i style=\"left:50.0%;width:12.5%;background:#F7DB88\"></i><i style=\"left:62.5%;width:37.5%;background:#4BB462\"></i><b style=\"left:71.2%\"></b><em style=\"left:37.5%\">30</em><em style=\"left:50.0%\">40</em><em style=\"left:62.5%\">50</em></div>"
+   "bar": "<div class=\"sbar\"><i style=\"left:0.0%;width:37.5%;background:#D33439\"></i><i style=\"left:37.5%;width:12.5%;background:#F7DB88\"></i><i style=\"left:50.0%;width:12.5%;background:#F7DB88\"></i><i style=\"left:62.5%;width:37.5%;background:#4BB462\"></i><b style=\"left:72.6%\"></b><em style=\"left:37.5%\">30</em><em style=\"left:50.0%\">40</em><em style=\"left:62.5%\">50</em></div>"
   },
   {
    "name": "0050 對季線／半年線",
-   "val": "收盤 91.50｜60MA 98.59｜120MA 102.04",
+   "val": "收盤 90.90｜60MA 98.58｜120MA 102.03",
    "lv": "red",
    "thr": "兩條都在上 綠；只站上一條 黃；都跌破 紅",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "note": "",
    "short": "季↓ 半年↓"
   }
  ],
  "avoid": {
   "regime": "空頭",
-  "regime_date": "2026-12-30",
+  "regime_date": "2026-12-31",
   "index_rebalance": false,
   "january": false,
   "bear_no_exdiv": true,

@@ -1,11 +1,11 @@
 {
  "name": "連續跌停開板紙上帳戶",
  "start": "2026-11-06",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "state": "ok",
- "total_pct": -16.739,
- "b0050_pct": 1.332,
- "vs_0050_pp": -18.071,
+ "total_pct": -15.876,
+ "b0050_pct": 0.668,
+ "vs_0050_pp": -16.544,
  "cash_pct": 74.6,
  "open": [
   {
@@ -14,11 +14,11 @@
    "signal_date": "2026-12-24",
    "entry_date": "2026-12-28",
    "entry_price": 1590.0,
-   "weight_pct": 8.7,
-   "last_price": 1705.0,
-   "net_pct_if_sold": 6.61,
-   "days_held": 3,
-   "days_left": 17
+   "weight_pct": 9.56,
+   "last_price": 1875.0,
+   "net_pct_if_sold": 17.24,
+   "days_held": 4,
+   "days_left": 16
   }
  ],
  "closed": [
@@ -157,16 +157,16 @@
  "win_rate_pct": 7.7,
  "avg_net_pct": -15.94,
  "watch": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "list": [],
   "mkt": {
-   "r20_pct": -6.54,
-   "close": 91.5,
-   "ma60": 98.5933,
+   "r20_pct": -6.58,
+   "close": 90.9,
+   "ma60": 98.2283,
    "and_ok": true,
    "ok": true,
    "why": null,
-   "data_asof": "2026-12-30"
+   "data_asof": "2026-12-31"
   },
   "base_n": null
  },
@@ -367,6 +367,11 @@
    "date": "2026-12-30",
    "pct": -16.739,
    "b0050": 1.332
+  },
+  {
+   "date": "2026-12-31",
+   "pct": -15.876,
+   "b0050": 0.668
   }
  ],
  "skipped": [
@@ -627,11 +632,11 @@
  "crash_and": {
   "name": "大盤急跌＋跌停開板紙上帳戶",
   "start": "2026-11-06",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "state": "ok",
   "total_pct": -17.276,
-  "b0050_pct": -4.706,
-  "vs_0050_pp": -12.57,
+  "b0050_pct": -5.331,
+  "vs_0050_pp": -11.945,
   "cash_pct": 82.72,
   "open": [],
   "closed": [
@@ -770,16 +775,16 @@
   "win_rate_pct": 7.7,
   "avg_net_pct": -15.94,
   "watch": {
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "list": [],
    "mkt": {
-    "r20_pct": -6.54,
-    "close": 91.5,
-    "ma60": 98.5933,
+    "r20_pct": -6.58,
+    "close": 90.9,
+    "ma60": 98.2283,
     "and_ok": true,
     "ok": true,
     "why": null,
-    "data_asof": "2026-12-30"
+    "data_asof": "2026-12-31"
    },
    "base_n": 0
   },
@@ -975,6 +980,11 @@
     "date": "2026-12-30",
     "pct": -17.276,
     "b0050": -4.706
+   },
+   {
+    "date": "2026-12-31",
+    "pct": -17.276,
+    "b0050": -5.331
    }
   ],
   "skipped": [
